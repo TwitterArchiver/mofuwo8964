@@ -1,0 +1,359 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2119930076385173504",
+        "3_2119930075886043136",
+        "3_2119930075869249536",
+        "3_2119930075923775488"
+      ]
+    },
+    "author_id": "1592719222940962817",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2119930080478802299",
+    "created_at": "2026-11-09T23:08:12.000Z",
+    "display_text_range": [
+      0,
+      87
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-10T00:08:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2119930080478802299"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1946149148878852096",
+          "start": 0,
+          "username": "todorokidoya1"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/q3UsEv8GJK",
+          "end": 111,
+          "expanded_url": "https://x.com/mofuwo8964/status/2119930080478802299/photo/1",
+          "media_key": "3_2119930076385173504",
+          "start": 88,
+          "url": "https://t.co/q3UsEv8GJK"
+        },
+        {
+          "display_url": "pic.x.com/q3UsEv8GJK",
+          "end": 111,
+          "expanded_url": "https://x.com/mofuwo8964/status/2119930080478802299/photo/1",
+          "media_key": "3_2119930075886043136",
+          "start": 88,
+          "url": "https://t.co/q3UsEv8GJK"
+        },
+        {
+          "display_url": "pic.x.com/q3UsEv8GJK",
+          "end": 111,
+          "expanded_url": "https://x.com/mofuwo8964/status/2119930080478802299/photo/1",
+          "media_key": "3_2119930075869249536",
+          "start": 88,
+          "url": "https://t.co/q3UsEv8GJK"
+        },
+        {
+          "display_url": "pic.x.com/q3UsEv8GJK",
+          "end": 111,
+          "expanded_url": "https://x.com/mofuwo8964/status/2119930080478802299/photo/1",
+          "media_key": "3_2119930075923775488",
+          "start": 88,
+          "url": "https://t.co/q3UsEv8GJK"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119930080478802299",
+    "in_reply_to_user_id": "1946149148878852096",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2119930076385173504"
+      },
+      {
+        "media_key": "3_2119930075886043136"
+      },
+      {
+        "media_key": "3_2119930075869249536"
+      },
+      {
+        "media_key": "3_2119930075923775488"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "@todorokidoya1 \n\n请问这位日本留学生可以回应一下盗号事件\n\n和偷拍推友及造黄谣事件吗？\n\n其他的涉及个人隐私就不发了 有其他受害者/和他见过的面的人可以联系我 https://t.co/q3UsEv8GJK"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2119930076385173504",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWuBLC-a4AAJq-Q.jpg",
+        "width": 1100
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2119930075886043136",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWuBLBHawAAHhbk.jpg",
+        "width": 1022
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2119930075869249536",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWuBLBDagAAT6cd.jpg",
+        "width": 1064
+      },
+      {
+        "height": 906,
+        "media_key": "3_2119930075923775488",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWuBLBQagAAvvIx.jpg",
+        "width": 1253
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119930076385173504",
+            "3_2119930075886043136",
+            "3_2119930075869249536",
+            "3_2119930075923775488"
+          ]
+        },
+        "author_id": "1592719222940962817",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2119930080478802299",
+        "created_at": "2026-11-09T23:08:12.000Z",
+        "display_text_range": [
+          0,
+          87
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T00:08:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119930080478802299"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1946149148878852096",
+              "start": 0,
+              "username": "todorokidoya1"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/q3UsEv8GJK",
+              "end": 111,
+              "expanded_url": "https://x.com/mofuwo8964/status/2119930080478802299/photo/1",
+              "media_key": "3_2119930076385173504",
+              "start": 88,
+              "url": "https://t.co/q3UsEv8GJK"
+            },
+            {
+              "display_url": "pic.x.com/q3UsEv8GJK",
+              "end": 111,
+              "expanded_url": "https://x.com/mofuwo8964/status/2119930080478802299/photo/1",
+              "media_key": "3_2119930075886043136",
+              "start": 88,
+              "url": "https://t.co/q3UsEv8GJK"
+            },
+            {
+              "display_url": "pic.x.com/q3UsEv8GJK",
+              "end": 111,
+              "expanded_url": "https://x.com/mofuwo8964/status/2119930080478802299/photo/1",
+              "media_key": "3_2119930075869249536",
+              "start": 88,
+              "url": "https://t.co/q3UsEv8GJK"
+            },
+            {
+              "display_url": "pic.x.com/q3UsEv8GJK",
+              "end": 111,
+              "expanded_url": "https://x.com/mofuwo8964/status/2119930080478802299/photo/1",
+              "media_key": "3_2119930075923775488",
+              "start": 88,
+              "url": "https://t.co/q3UsEv8GJK"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119930080478802299",
+        "in_reply_to_user_id": "1946149148878852096",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2119930076385173504"
+          },
+          {
+            "media_key": "3_2119930075886043136"
+          },
+          {
+            "media_key": "3_2119930075869249536"
+          },
+          {
+            "media_key": "3_2119930075923775488"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "@todorokidoya1 \n\n请问这位日本留学生可以回应一下盗号事件\n\n和偷拍推友及造黄谣事件吗？\n\n其他的涉及个人隐私就不发了 有其他受害者/和他见过的面的人可以联系我 https://t.co/q3UsEv8GJK"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-16T03:20:40.000Z",
+        "description": "ひとりごと｜愚痴｜名字可以是迷雾｜迷雾之〇〇@data_syuxchu｜神秘的裏垢@batsu_emotion",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 22,
+                "username": "data_syuxchu"
+              },
+              {
+                "end": 55,
+                "start": 41,
+                "username": "batsu_emotion"
+              }
+            ]
+          }
+        },
+        "id": "1592719222940962817",
+        "is_identity_verified": false,
+        "location": "你的腋下",
+        "most_recent_tweet_id": "2119930080478802299",
+        "name": "腋窝",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1592719222940962817/1790639257",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117132142358724608/LlgZuaE1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3097,
+          "following_count": 983,
+          "like_count": 4842,
+          "listed_count": 4,
+          "media_count": 274,
+          "tweet_count": 3967
+        },
+        "url": "",
+        "username": "mofuwo8964",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-07-18T10:05:17.000Z",
+        "description": "到死为止的人生全部献给你了@Ayanekawaii2\n小号@o0omftft",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 26,
+                "start": 13,
+                "username": "Ayanekawaii2"
+              },
+              {
+                "end": 38,
+                "start": 29,
+                "username": "o0omftft"
+              }
+            ]
+          }
+        },
+        "id": "1946149148878852096",
+        "is_identity_verified": false,
+        "location": "绘画世界",
+        "most_recent_tweet_id": "2119578386859426269",
+        "name": "0o0",
+        "pinned_tweet_id": "2103138248113692692",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1946149148878852096/1753153892",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1947494571715461120/yN7x2Gqe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 529,
+          "following_count": 575,
+          "like_count": 87483,
+          "listed_count": 0,
+          "media_count": 533,
+          "tweet_count": 5566
+        },
+        "url": "",
+        "username": "todorokidoya1",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,237 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1592719222940962817",
+    "conversation_id": "2120820853189628110",
+    "created_at": "2026-11-12T10:17:53.000Z",
+    "display_text_range": [
+      10,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-12T11:17:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120823387031470289"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2071560737991057408",
+          "start": 0,
+          "username": "Ayuyu629"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120823387031470289",
+    "in_reply_to_user_id": "2071560737991057408",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120822090597281974",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Ayuyu629 没事呃啊啊有好心人帮我"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1592719222940962817",
+        "conversation_id": "2120820853189628110",
+        "created_at": "2026-11-12T10:17:53.000Z",
+        "display_text_range": [
+          10,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T11:17:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120823387031470289"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2071560737991057408",
+              "start": 0,
+              "username": "Ayuyu629"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120823387031470289",
+        "in_reply_to_user_id": "2071560737991057408",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120822090597281974",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Ayuyu629 没事呃啊啊有好心人帮我"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2071560737991057408",
+        "conversation_id": "2120820853189628110",
+        "created_at": "2026-11-12T10:12:44.000Z",
+        "display_text_range": [
+          12,
+          75
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T11:12:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120822090597281974"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1592719222940962817",
+              "start": 0,
+              "username": "mofuwo8964"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120822090597281974",
+        "in_reply_to_user_id": "1592719222940962817",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 5,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120820853189628110",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@mofuwo8964 一般欠两个月钱没有交，才会清退，清退要走法律程序，又会墨迹一些时间，开信用卡吃饭，把现金留一下，凑凑钱，两个月一交，足够喘气了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-16T03:20:40.000Z",
+        "description": "ひとりごと｜愚痴｜名字可以是迷雾｜迷雾之〇〇@data_syuxchu｜神秘的裏垢@batsu_emotion",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 22,
+                "username": "data_syuxchu"
+              },
+              {
+                "end": 55,
+                "start": 41,
+                "username": "batsu_emotion"
+              }
+            ]
+          }
+        },
+        "id": "1592719222940962817",
+        "is_identity_verified": false,
+        "location": "你的腋下",
+        "most_recent_tweet_id": "2120823387031470289",
+        "name": "腋窝",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1592719222940962817/1790639257",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117132142358724608/LlgZuaE1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3578,
+          "following_count": 987,
+          "like_count": 4860,
+          "listed_count": 4,
+          "media_count": 283,
+          "tweet_count": 3997
+        },
+        "url": "",
+        "username": "mofuwo8964",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-29T11:48:29.000Z",
+        "description": "你仲好咩",
+        "id": "2071560737991057408",
+        "is_identity_verified": false,
+        "location": "金木犀の夜",
+        "most_recent_tweet_id": "2120823214641418433",
+        "name": "13d",
+        "pinned_tweet_id": "2071563990660956480",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2071560737991057408/1794332271",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120209461180784640/bdAMOppW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 98,
+          "following_count": 520,
+          "like_count": 11037,
+          "listed_count": 0,
+          "media_count": 86,
+          "tweet_count": 1192
+        },
+        "url": "",
+        "username": "Ayuyu629",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

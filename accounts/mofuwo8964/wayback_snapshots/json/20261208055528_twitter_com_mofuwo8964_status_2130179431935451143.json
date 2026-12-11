@@ -1,0 +1,269 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1592719222940962817",
+    "conversation_id": "2130179431935451143",
+    "created_at": "2026-12-08T05:55:28.000Z",
+    "display_text_range": [
+      0,
+      65
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-08T06:55:28.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2130179431935451143"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/omkrgna30z8112…",
+          "end": 89,
+          "expanded_url": "https://twitter.com/omkrgna30z81125/status/2129783043141591099",
+          "start": 66,
+          "url": "https://t.co/CWeu9MFkBS"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130179431935451143",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129783043141591099",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "魔人，看到未成年跟成年人拍这种照片第一反应不是被骗了而是骂人是倒贴臭婊子，男的就是个帅的也不合理啊，谁家成年人和15岁的小孩上床？ https://t.co/CWeu9MFkBS"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2129783035826769920",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY6CYxMbkAAl1ba.jpg",
+        "width": 942
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2129783035822567424",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY6CYxLbcAA_pEt.jpg",
+        "width": 946
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1592719222940962817",
+        "conversation_id": "2130179431935451143",
+        "created_at": "2026-12-08T05:55:28.000Z",
+        "display_text_range": [
+          0,
+          65
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T06:55:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130179431935451143"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/omkrgna30z8112…",
+              "end": 89,
+              "expanded_url": "https://twitter.com/omkrgna30z81125/status/2129783043141591099",
+              "start": 66,
+              "url": "https://t.co/CWeu9MFkBS"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130179431935451143",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129783043141591099",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "魔人，看到未成年跟成年人拍这种照片第一反应不是被骗了而是骂人是倒贴臭婊子，男的就是个帅的也不合理啊，谁家成年人和15岁的小孩上床？ https://t.co/CWeu9MFkBS"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129783035826769920",
+            "3_2129783035822567424"
+          ]
+        },
+        "author_id": "1949107506732814336",
+        "conversation_id": "2129783043141591099",
+        "created_at": "2026-12-07T03:40:21.000Z",
+        "display_text_range": [
+          0,
+          69
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T04:40:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129783043141591099"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/OkRpbVFayf",
+              "end": 93,
+              "expanded_url": "https://x.com/OmkRGnA30z81125/status/2129783043141591099/photo/1",
+              "media_key": "3_2129783035826769920",
+              "start": 70,
+              "url": "https://t.co/OkRpbVFayf"
+            },
+            {
+              "display_url": "pic.x.com/OkRpbVFayf",
+              "end": 93,
+              "expanded_url": "https://x.com/OmkRGnA30z81125/status/2129783043141591099/photo/2",
+              "media_key": "3_2129783035822567424",
+              "start": 70,
+              "url": "https://t.co/OkRpbVFayf"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129783043141591099",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2129783035826769920"
+          },
+          {
+            "media_key": "3_2129783035822567424"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 251,
+          "impression_count": 901291,
+          "like_count": 2708,
+          "quote_count": 16,
+          "reply_count": 831,
+          "retweet_count": 45
+        },
+        "reply_settings": "everyone",
+        "text": "我看到这种臭婊子就好气啊，未成年倒贴丑猪男，没长脑子是不是，女的年龄小不懂事男的不懂吗，有恋丑癖能不能别发出来，看到那张脸cnm的恶心吐了 https://t.co/OkRpbVFayf"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-16T03:20:40.000Z",
+        "description": "ひとりごと｜愚痴｜名字可以是迷雾｜迷雾之〇〇@data_syuxchu｜分身@batsu_emotion误ban请联系分身解除TT支持再续前缘，不支持有仇和好",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 22,
+                "username": "data_syuxchu"
+              },
+              {
+                "end": 52,
+                "start": 38,
+                "username": "batsu_emotion"
+              }
+            ]
+          }
+        },
+        "id": "1592719222940962817",
+        "is_identity_verified": false,
+        "location": "你的腋下",
+        "most_recent_tweet_id": "2130179431935451143",
+        "name": "腋窝",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1592719222940962817/1790639257",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2129893396647120896/Ll5rysN5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3559,
+          "following_count": 977,
+          "like_count": 5068,
+          "listed_count": 4,
+          "media_count": 280,
+          "tweet_count": 4069
+        },
+        "url": "",
+        "username": "mofuwo8964",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-07-26T14:01:03.000Z",
+        "description": "",
+        "id": "1949107506732814336",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2129965895644795371",
+        "name": "锦絮",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1949107506732814336/1755802329",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1954511751955038208/IGFOA6o4_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 160,
+          "following_count": 24,
+          "like_count": 3408,
+          "listed_count": 0,
+          "media_count": 2,
+          "tweet_count": 33
+        },
+        "url": "",
+        "username": "OmkRGnA30z81125",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

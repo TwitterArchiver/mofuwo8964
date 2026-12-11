@@ -1,0 +1,237 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1592719222940962817",
+    "conversation_id": "2116017116604457424",
+    "created_at": "2026-10-30T05:20:34.000Z",
+    "display_text_range": [
+      13,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-30T06:20:34.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116037522698727918"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1427871033420173316",
+          "start": 0,
+          "username": "GlacierKilo"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116037522698727918",
+    "in_reply_to_user_id": "1427871033420173316",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116037325633544670",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@GlacierKilo 我是河南人我就很美啊"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1592719222940962817",
+        "conversation_id": "2116017116604457424",
+        "created_at": "2026-10-30T05:20:34.000Z",
+        "display_text_range": [
+          13,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T06:20:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116037522698727918"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1427871033420173316",
+              "start": 0,
+              "username": "GlacierKilo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116037522698727918",
+        "in_reply_to_user_id": "1427871033420173316",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116037325633544670",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@GlacierKilo 我是河南人我就很美啊"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1427871033420173316",
+        "conversation_id": "2116017116604457424",
+        "created_at": "2026-10-30T05:19:47.000Z",
+        "display_text_range": [
+          12,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T06:19:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116037325633544670"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1592719222940962817",
+              "start": 0,
+              "username": "mofuwo8964"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116037325633544670",
+        "in_reply_to_user_id": "1592719222940962817",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116017116604457424",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@mofuwo8964 长相主要看出生地。像蓝战飞是典型的河南人长相，河南人就是丑"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-16T03:20:40.000Z",
+        "description": "ひとりごと｜愚痴｜名字可以是迷雾｜迷雾之〇〇@data_syuxchu｜神秘的裏垢@batsu_emotion",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 22,
+                "username": "data_syuxchu"
+              },
+              {
+                "end": 55,
+                "start": 41,
+                "username": "batsu_emotion"
+              }
+            ]
+          }
+        },
+        "id": "1592719222940962817",
+        "is_identity_verified": false,
+        "location": "你的腋下",
+        "most_recent_tweet_id": "2116037522698727918",
+        "name": "腋窝",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1592719222940962817/1790639257",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090879567661760512/AiZVYjv4_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3099,
+          "following_count": 986,
+          "like_count": 4798,
+          "listed_count": 3,
+          "media_count": 272,
+          "tweet_count": 3887
+        },
+        "url": "",
+        "username": "mofuwo8964",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-08-18T05:53:18.000Z",
+        "description": "Amateur Design Engineer 🫂\n毛泽东是邪恶的独裁者，如果你不同意，我不要和你说话。",
+        "id": "1427871033420173316",
+        "is_identity_verified": false,
+        "location": "Not here",
+        "most_recent_tweet_id": "2116037325633544670",
+        "name": "𝙆𝙞𝙡𝙤",
+        "pinned_tweet_id": "2115278757485592874",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1427871033420173316/1752200656",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1962471252788154368/zjMYDQpt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1174,
+          "following_count": 6862,
+          "like_count": 57877,
+          "listed_count": 60,
+          "media_count": 1231,
+          "tweet_count": 27103
+        },
+        "url": "",
+        "username": "GlacierKilo",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

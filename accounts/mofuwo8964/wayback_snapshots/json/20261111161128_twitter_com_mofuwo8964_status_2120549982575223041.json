@@ -1,0 +1,303 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2120511994851971072"
+      ],
+      "media_source_tweet_id": [
+        "2120512006163984852"
+      ]
+    },
+    "author_id": "1592719222940962817",
+    "conversation_id": "2120549982575223041",
+    "created_at": "2026-11-11T16:11:28.000Z",
+    "display_text_range": [
+      0,
+      67
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-11T17:11:28.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120549982575223041"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2035973788995895296",
+          "start": 3,
+          "username": "Kamess120506"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/EPpFKAxakK",
+          "end": 67,
+          "expanded_url": "https://x.com/Kamess120506/status/2120512006163984852/photo/1",
+          "media_key": "3_2120511994851971072",
+          "start": 44,
+          "url": "https://t.co/EPpFKAxakK"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120549982575223041",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2120511994851971072"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120512006163984852",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Kamess120506: 蜜蜜你敢不装疯卖傻正面回应一下你毁号开盒的事情不😂 https://t.co/EPpFKAxakK"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2120511994851971072",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW2SbKMbUAArboc.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120511994851971072"
+          ],
+          "media_source_tweet_id": [
+            "2120512006163984852"
+          ]
+        },
+        "author_id": "1592719222940962817",
+        "conversation_id": "2120549982575223041",
+        "created_at": "2026-11-11T16:11:28.000Z",
+        "display_text_range": [
+          0,
+          67
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T17:11:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120549982575223041"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2035973788995895296",
+              "start": 3,
+              "username": "Kamess120506"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/EPpFKAxakK",
+              "end": 67,
+              "expanded_url": "https://x.com/Kamess120506/status/2120512006163984852/photo/1",
+              "media_key": "3_2120511994851971072",
+              "start": 44,
+              "url": "https://t.co/EPpFKAxakK"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120549982575223041",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2120511994851971072"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120512006163984852",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Kamess120506: 蜜蜜你敢不装疯卖傻正面回应一下你毁号开盒的事情不😂 https://t.co/EPpFKAxakK"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120511994851971072"
+          ]
+        },
+        "author_id": "2035973788995895296",
+        "conversation_id": "2120512006163984852",
+        "created_at": "2026-11-11T13:40:34.000Z",
+        "display_text_range": [
+          0,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T14:40:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120512006163984852"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/EPpFKAxakK",
+              "end": 49,
+              "expanded_url": "https://x.com/Kamess120506/status/2120512006163984852/photo/1",
+              "media_key": "3_2120511994851971072",
+              "start": 26,
+              "url": "https://t.co/EPpFKAxakK"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120512006163984852",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2120511994851971072"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 102,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "蜜蜜你敢不装疯卖傻正面回应一下你毁号开盒的事情不😂 https://t.co/EPpFKAxakK"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-16T03:20:40.000Z",
+        "description": "ひとりごと｜愚痴｜名字可以是迷雾｜迷雾之〇〇@data_syuxchu｜神秘的裏垢@batsu_emotion",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 22,
+                "username": "data_syuxchu"
+              },
+              {
+                "end": 55,
+                "start": 41,
+                "username": "batsu_emotion"
+              }
+            ]
+          }
+        },
+        "id": "1592719222940962817",
+        "is_identity_verified": false,
+        "location": "你的腋下",
+        "most_recent_tweet_id": "2120549982575223041",
+        "name": "腋窝",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1592719222940962817/1790639257",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117132142358724608/LlgZuaE1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3574,
+          "following_count": 986,
+          "like_count": 4860,
+          "listed_count": 4,
+          "media_count": 282,
+          "tweet_count": 3992
+        },
+        "url": "",
+        "username": "mofuwo8964",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-23T06:56:02.000Z",
+        "description": "@Ayanekawaii2宿敌就是妻子啊，宿敌是不可以变成妻子的，变成妻子了你就再也不能坦率地看着宿敌的眼睛再和他说我要杀了你了。。如果变成妻子了你们就只能在夜晚一起缩在被子里再钻进欲望与爱的温床了。。所以宿敌只能是妻子。。哦不。。。。我是说。。。所以妻子只能是宿敌。。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 0,
+                "username": "Ayanekawaii2"
+              }
+            ]
+          }
+        },
+        "id": "2035973788995895296",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120537239713464453",
+        "name": "雨落飘带",
+        "pinned_tweet_id": "2116827793623519256",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2035973788995895296/1774249240",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2035974853371760640/2KYX2D4o_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 64,
+          "following_count": 61,
+          "like_count": 2673,
+          "listed_count": 0,
+          "media_count": 42,
+          "tweet_count": 552
+        },
+        "url": "",
+        "username": "Kamess120506",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

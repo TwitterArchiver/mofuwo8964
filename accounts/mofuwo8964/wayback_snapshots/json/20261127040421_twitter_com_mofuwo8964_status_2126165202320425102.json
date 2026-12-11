@@ -1,0 +1,251 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1592719222940962817",
+    "conversation_id": "2126020158875636015",
+    "created_at": "2026-11-27T04:04:21.000Z",
+    "display_text_range": [
+      12,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T05:04:21.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126165202320425102"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1477934592795414530",
+          "start": 0,
+          "username": "RavenCatex"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126165202320425102",
+    "in_reply_to_user_id": "1477934592795414530",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126153853611745747",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@RavenCatex 好的！！"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1592719222940962817",
+        "conversation_id": "2126020158875636015",
+        "created_at": "2026-11-27T04:04:21.000Z",
+        "display_text_range": [
+          12,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T05:04:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126165202320425102"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1477934592795414530",
+              "start": 0,
+              "username": "RavenCatex"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126165202320425102",
+        "in_reply_to_user_id": "1477934592795414530",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126153853611745747",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@RavenCatex 好的！！"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1477934592795414530",
+        "conversation_id": "2126020158875636015",
+        "created_at": "2026-11-27T03:19:15.000Z",
+        "display_text_range": [
+          12,
+          136
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T04:19:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126153853611745747"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1592719222940962817",
+              "start": 0,
+              "username": "mofuwo8964"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126153853611745747",
+        "in_reply_to_user_id": "1592719222940962817",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 20,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126020158875636015",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@mofuwo8964 接稿还是有点卷的，与其说收入不高更像看天吃饭，一个月有赚几个月0蛋这样\n我是建议如果真的到了没饭吃的境地跑跑外卖真不算什么坏事的，每天只跑跑几个夜单，路上车少人少比较安全，买家事少基本都是叫你放门口不敲门不打电话打扰什么的，偶尔还能赚点跑腿费\n加油"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-16T03:20:40.000Z",
+        "description": "ひとりごと｜愚痴｜名字可以是迷雾｜迷雾之〇〇@data_syuxchu｜",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 22,
+                "username": "data_syuxchu"
+              }
+            ]
+          }
+        },
+        "id": "1592719222940962817",
+        "is_identity_verified": false,
+        "location": "你的腋下",
+        "most_recent_tweet_id": "2126165202320425102",
+        "name": "腋窝",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1592719222940962817/1790639257",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117132142358724608/LlgZuaE1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3559,
+          "following_count": 982,
+          "like_count": 4996,
+          "listed_count": 3,
+          "media_count": 275,
+          "tweet_count": 4024
+        },
+        "url": "",
+        "username": "mofuwo8964",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-01-03T09:27:31.000Z",
+        "description": "仿生魅魔会梦见电子菩萨吗\n分身@Raven_Rerebabe\n提问箱 https://t.co/oJAH0Ym4GQ",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 30,
+                "start": 15,
+                "username": "Raven_Rerebabe"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/ravencat",
+                "end": 58,
+                "expanded_url": "https://ngl.link/ravencat",
+                "start": 35,
+                "url": "https://t.co/oJAH0Ym4GQ"
+              }
+            ]
+          }
+        },
+        "id": "1477934592795414530",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2126161515841737111",
+        "name": "RavenCat鸦猫🐦‍⬛🐈‍⬛",
+        "pinned_tweet_id": "2113445444441518188",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1477934592795414530/1795670166",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2125820824376778752/SPz87-xd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3712,
+          "following_count": 581,
+          "like_count": 10719,
+          "listed_count": 7,
+          "media_count": 815,
+          "tweet_count": 5978
+        },
+        "url": "",
+        "username": "RavenCatex",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

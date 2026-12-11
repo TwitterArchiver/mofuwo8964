@@ -1,0 +1,310 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1592719222940962817",
+    "conversation_id": "2119945662532026432",
+    "created_at": "2026-11-10T00:53:24.000Z",
+    "display_text_range": [
+      42,
+      48
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-10T01:53:24.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119956554179076547"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1963428247003435010",
+          "start": 0,
+          "username": "Van04092025"
+        },
+        {
+          "end": 27,
+          "id": "1946149148878852096",
+          "start": 13,
+          "username": "todorokidoya1"
+        },
+        {
+          "end": 41,
+          "id": "1786771245750755328",
+          "start": 28,
+          "username": "Ayanekawaii2"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119956554179076547",
+    "in_reply_to_user_id": "1963428247003435010",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119946979753214008",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Van04092025 @todorokidoya1 @Ayanekawaii2 这对公母魔了"
+  },
+  "errors": [
+    {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [2119946979753214008].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "2119946979753214008",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "2119946979753214008"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1592719222940962817",
+        "conversation_id": "2119945662532026432",
+        "created_at": "2026-11-10T00:53:24.000Z",
+        "display_text_range": [
+          42,
+          48
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T01:53:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119956554179076547"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1963428247003435010",
+              "start": 0,
+              "username": "Van04092025"
+            },
+            {
+              "end": 27,
+              "id": "1946149148878852096",
+              "start": 13,
+              "username": "todorokidoya1"
+            },
+            {
+              "end": 41,
+              "id": "1786771245750755328",
+              "start": 28,
+              "username": "Ayanekawaii2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119956554179076547",
+        "in_reply_to_user_id": "1963428247003435010",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119946979753214008",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Van04092025 @todorokidoya1 @Ayanekawaii2 这对公母魔了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-16T03:20:40.000Z",
+        "description": "ひとりごと｜愚痴｜名字可以是迷雾｜迷雾之〇〇@data_syuxchu｜神秘的裏垢@batsu_emotion",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 22,
+                "username": "data_syuxchu"
+              },
+              {
+                "end": 55,
+                "start": 41,
+                "username": "batsu_emotion"
+              }
+            ]
+          }
+        },
+        "id": "1592719222940962817",
+        "is_identity_verified": false,
+        "location": "你的腋下",
+        "most_recent_tweet_id": "2119956554179076547",
+        "name": "腋窝",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1592719222940962817/1790639257",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117132142358724608/LlgZuaE1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3097,
+          "following_count": 984,
+          "like_count": 4842,
+          "listed_count": 4,
+          "media_count": 277,
+          "tweet_count": 3974
+        },
+        "url": "",
+        "username": "mofuwo8964",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-09-04T02:26:38.000Z",
+        "description": "人的复杂程度超出了语言能够描述的范围",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "youtu.be/hcaPRXx3EzA",
+                "end": 23,
+                "expanded_url": "https://youtu.be/hcaPRXx3EzA",
+                "start": 0,
+                "url": "https://t.co/ltSUlrJlV1"
+              }
+            ]
+          }
+        },
+        "id": "1963428247003435010",
+        "is_identity_verified": false,
+        "location": "Uranus",
+        "most_recent_tweet_id": "2119037845369475249",
+        "name": "Van 梵(｡ ́︿ ̀｡)",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1963428247003435010/1758803088",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1967895486330966022/wnZsvxB8_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 642,
+          "following_count": 253,
+          "like_count": 18774,
+          "listed_count": 0,
+          "media_count": 293,
+          "tweet_count": 5580
+        },
+        "url": "https://t.co/ltSUlrJlV1",
+        "username": "Van04092025",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-07-18T10:05:17.000Z",
+        "description": "到死为止的人生全部献给你了@Ayanekawaii2\n小号@o0omftft",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 26,
+                "start": 13,
+                "username": "Ayanekawaii2"
+              },
+              {
+                "end": 38,
+                "start": 29,
+                "username": "o0omftft"
+              }
+            ]
+          }
+        },
+        "id": "1946149148878852096",
+        "is_identity_verified": false,
+        "location": "绘画世界",
+        "most_recent_tweet_id": "2119578386859426269",
+        "name": "0o0",
+        "pinned_tweet_id": "2103138248113692692",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1946149148878852096/1753153892",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1947494571715461120/yN7x2Gqe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 529,
+          "following_count": 575,
+          "like_count": 87543,
+          "listed_count": 0,
+          "media_count": 533,
+          "tweet_count": 5566
+        },
+        "url": "",
+        "username": "todorokidoya1",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-05-04T14:54:06.000Z",
+        "description": "和@todorokidoya1很幸福\n单机中 有缘再见",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 15,
+                "start": 1,
+                "username": "todorokidoya1"
+              }
+            ]
+          }
+        },
+        "id": "1786771245750755328",
+        "is_identity_verified": false,
+        "location": "不死会相逢",
+        "most_recent_tweet_id": "2116447412676071921",
+        "name": "萌小月存档号",
+        "pinned_tweet_id": "2116186560689578178",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1786771245750755328/1780847448",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2089218334667788288/kDANtfwN_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 8,
+          "following_count": 28,
+          "like_count": 2933,
+          "listed_count": 2,
+          "media_count": 342,
+          "tweet_count": 3231
+        },
+        "url": "",
+        "username": "Ayanekawaii2",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

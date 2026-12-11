@@ -1,0 +1,241 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1592719222940962817",
+    "conversation_id": "2129969590302351541",
+    "created_at": "2026-12-07T16:01:37.000Z",
+    "display_text_range": [
+      0,
+      27
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-07T17:01:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2129969590302351541"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/quezi32/status…",
+          "end": 51,
+          "expanded_url": "https://twitter.com/quezi32/status/2129811512911102345",
+          "start": 28,
+          "url": "https://t.co/qxFtXUAkMh"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129969590302351541",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129811512911102345",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "接接接，我初中那会还有人和我一起穿但现在完全没了😭😭😭 https://t.co/qxFtXUAkMh"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1592719222940962817",
+        "conversation_id": "2129969590302351541",
+        "created_at": "2026-12-07T16:01:37.000Z",
+        "display_text_range": [
+          0,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T17:01:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129969590302351541"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/quezi32/status…",
+              "end": 51,
+              "expanded_url": "https://twitter.com/quezi32/status/2129811512911102345",
+              "start": 28,
+              "url": "https://t.co/qxFtXUAkMh"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129969590302351541",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129811512911102345",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "接接接，我初中那会还有人和我一起穿但现在完全没了😭😭😭 https://t.co/qxFtXUAkMh"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1803423492890828805",
+        "conversation_id": "2129811512911102345",
+        "created_at": "2026-12-07T05:33:29.000Z",
+        "display_text_range": [
+          0,
+          115
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T06:33:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129811512911102345"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2129811512911102345",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 11,
+          "impression_count": 22753,
+          "like_count": 945,
+          "quote_count": 2,
+          "reply_count": 19,
+          "retweet_count": 5
+        },
+        "reply_settings": "everyone",
+        "text": "小学的时候认识一个穿Lolita的男生 后来我不咋用QQ就完全没关注了\n已经过去十几年了昨天下午看到他点赞我的新动态\n我一点进他主页发现他还在穿Lolita而且他似乎已经结婚了 他老婆也穿Lolita他们还一起去拍正片🥺好幸福呀…"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-16T03:20:40.000Z",
+        "description": "ひとりごと｜愚痴｜名字可以是迷雾｜迷雾之〇〇@data_syuxchu｜分身@batsu_emotion误ban请联系分身解除TT支持再续前缘，不支持有仇和好",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 22,
+                "username": "data_syuxchu"
+              },
+              {
+                "end": 52,
+                "start": 38,
+                "username": "batsu_emotion"
+              }
+            ]
+          }
+        },
+        "id": "1592719222940962817",
+        "is_identity_verified": false,
+        "location": "你的腋下",
+        "most_recent_tweet_id": "2129969590302351541",
+        "name": "腋窝",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1592719222940962817/1790639257",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2129893396647120896/Ll5rysN5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3558,
+          "following_count": 977,
+          "like_count": 5061,
+          "listed_count": 4,
+          "media_count": 281,
+          "tweet_count": 4066
+        },
+        "url": "",
+        "username": "mofuwo8964",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-06-19T13:44:12.000Z",
+        "description": "想我可以来这里找我^^\nhttps://t.co/5lxHG5El44\n@xiaoque322 只过互关或者v我50助力我疯狂星期四😋",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 47,
+                "start": 36,
+                "username": "xiaoque322"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/xiaoque2",
+                "end": 35,
+                "expanded_url": "https://ngl.link/xiaoque2",
+                "start": 12,
+                "url": "https://t.co/5lxHG5El44"
+              }
+            ]
+          }
+        },
+        "id": "1803423492890828805",
+        "is_identity_verified": false,
+        "location": "萧逸床上",
+        "most_recent_tweet_id": "2129967956188955036",
+        "name": "小缺干脆面",
+        "pinned_tweet_id": "2117151952685658496",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1803423492890828805/1792232537",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113681296367161344/ZPySPwzR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 389,
+          "following_count": 130,
+          "like_count": 16958,
+          "listed_count": 0,
+          "media_count": 251,
+          "tweet_count": 4804
+        },
+        "url": "",
+        "username": "quezi32",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

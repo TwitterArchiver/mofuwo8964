@@ -1,0 +1,241 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1592719222940962817",
+    "conversation_id": "2128421359248441407",
+    "created_at": "2026-12-03T09:29:30.000Z",
+    "display_text_range": [
+      0,
+      122
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-03T10:29:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128421359248441407"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1926589725189476352",
+          "start": 3,
+          "username": "sandyyyy0922"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128421359248441407",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 168
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128000460422303919",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @sandyyyy0922: 我觉得墙内女同塑造的“双是过街老鼠人人喊打”的印象真的很土逼。。。。自己一边高举“性取向自由/心之所向”之类的旗帜给自己谋权益，却要压迫另一种性取向的生存环境。。。。真的很土逼很弱智，有种在扮演小众角色的感觉"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1592719222940962817",
+        "conversation_id": "2128421359248441407",
+        "created_at": "2026-12-03T09:29:30.000Z",
+        "display_text_range": [
+          0,
+          122
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T10:29:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128421359248441407"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1926589725189476352",
+              "start": 3,
+              "username": "sandyyyy0922"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128421359248441407",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 168
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128000460422303919",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @sandyyyy0922: 我觉得墙内女同塑造的“双是过街老鼠人人喊打”的印象真的很土逼。。。。自己一边高举“性取向自由/心之所向”之类的旗帜给自己谋权益，却要压迫另一种性取向的生存环境。。。。真的很土逼很弱智，有种在扮演小众角色的感觉"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1926589725189476352",
+        "conversation_id": "2128000460422303919",
+        "created_at": "2026-12-02T05:37:00.000Z",
+        "display_text_range": [
+          0,
+          104
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T06:37:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128000460422303919"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2128000460422303919",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 42,
+          "impression_count": 94390,
+          "like_count": 3474,
+          "quote_count": 31,
+          "reply_count": 84,
+          "retweet_count": 168
+        },
+        "reply_settings": "everyone",
+        "text": "我觉得墙内女同塑造的“双是过街老鼠人人喊打”的印象真的很土逼。。。。自己一边高举“性取向自由/心之所向”之类的旗帜给自己谋权益，却要压迫另一种性取向的生存环境。。。。真的很土逼很弱智，有种在扮演小众角色的感觉"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-16T03:20:40.000Z",
+        "description": "ひとりごと｜愚痴｜名字可以是迷雾｜迷雾之〇〇@data_syuxchu｜分身@batsu_emotion误ban请联系分身解除TT支持再续前缘，不支持有仇和好",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 22,
+                "username": "data_syuxchu"
+              },
+              {
+                "end": 52,
+                "start": 38,
+                "username": "batsu_emotion"
+              }
+            ]
+          }
+        },
+        "id": "1592719222940962817",
+        "is_identity_verified": false,
+        "location": "你的腋下",
+        "most_recent_tweet_id": "2128421359248441407",
+        "name": "腋窝",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1592719222940962817/1790639257",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117132142358724608/LlgZuaE1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3564,
+          "following_count": 980,
+          "like_count": 5020,
+          "listed_count": 4,
+          "media_count": 275,
+          "tweet_count": 4032
+        },
+        "url": "",
+        "username": "mofuwo8964",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-05-25T10:42:55.000Z",
+        "description": "🇨🇦｜废话+照片随机掉落+恋爱碎片（啥都发点｜07天秤｜叫我M豆或者豆就好｜Bisexual｜infj｜有老公/男友/哥哥/宝宝（同一个人）｜另一个豆@woxihuandaMdou｜不蓝v互关，只关注我喜欢的",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 90,
+                "start": 75,
+                "username": "woxihuandaMdou"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/mmmmmmmm35140",
+                "end": 23,
+                "expanded_url": "https://ngl.link/mmmmmmmm35140",
+                "start": 0,
+                "url": "https://t.co/mapNyFHeXh"
+              }
+            ]
+          }
+        },
+        "id": "1926589725189476352",
+        "is_identity_verified": false,
+        "location": "M豆星",
+        "most_recent_tweet_id": "2128382729863495970",
+        "name": "黄色大M豆🫘",
+        "pinned_tweet_id": "2058565041256063190",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1926589725189476352/1771819086",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1926595280301875202/aWTzMjuv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2514,
+          "following_count": 338,
+          "like_count": 5695,
+          "listed_count": 2,
+          "media_count": 459,
+          "tweet_count": 5153
+        },
+        "url": "https://t.co/mapNyFHeXh",
+        "username": "sandyyyy0922",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

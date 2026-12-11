@@ -1,0 +1,221 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1592719222940962817",
+    "conversation_id": "2116506899231473817",
+    "created_at": "2026-10-31T12:38:58.000Z",
+    "display_text_range": [
+      12,
+      38
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-31T13:38:58.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116510238706958357"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1751232930507063299",
+          "start": 0,
+          "username": "XuHar31002"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116510238706958357",
+    "in_reply_to_user_id": "1751232930507063299",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116506899231473817",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@XuHar31002 我对你感兴趣但是我也不会说话，。哦不hrk，。。，，"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1592719222940962817",
+        "conversation_id": "2116506899231473817",
+        "created_at": "2026-10-31T12:38:58.000Z",
+        "display_text_range": [
+          12,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T13:38:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116510238706958357"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1751232930507063299",
+              "start": 0,
+              "username": "XuHar31002"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116510238706958357",
+        "in_reply_to_user_id": "1751232930507063299",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116506899231473817",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@XuHar31002 我对你感兴趣但是我也不会说话，。哦不hrk，。。，，"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1751232930507063299",
+        "conversation_id": "2116506899231473817",
+        "created_at": "2026-10-31T12:25:42.000Z",
+        "display_text_range": [
+          0,
+          45
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T13:25:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116506899231473817"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2116506899231473817",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 13,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "只能跟对我感兴趣的人说话了！因为我不会说话！没被当做透明飘过的感觉被届到真的是极其幸福之事"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-16T03:20:40.000Z",
+        "description": "ひとりごと｜愚痴｜名字可以是迷雾｜迷雾之〇〇@data_syuxchu｜神秘的裏垢@batsu_emotion",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 22,
+                "username": "data_syuxchu"
+              },
+              {
+                "end": 55,
+                "start": 41,
+                "username": "batsu_emotion"
+              }
+            ]
+          }
+        },
+        "id": "1592719222940962817",
+        "is_identity_verified": false,
+        "location": "你的腋下",
+        "most_recent_tweet_id": "2116510238706958357",
+        "name": "腋窝",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1592719222940962817/1790639257",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090879567661760512/AiZVYjv4_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3103,
+          "following_count": 986,
+          "like_count": 4812,
+          "listed_count": 3,
+          "media_count": 273,
+          "tweet_count": 3898
+        },
+        "url": "",
+        "username": "mofuwo8964",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-01-27T13:17:32.000Z",
+        "description": "紫蘑菇/社恐全开⚠️/リア充はみんな爆発だ💥‼️/空气透明者/社交力倒扣1000分的绝对阴咖/喋りたい",
+        "id": "1751232930507063299",
+        "is_identity_verified": false,
+        "location": "紫蘑菇海",
+        "most_recent_tweet_id": "2116507266929324094",
+        "name": "裸海蝶",
+        "pinned_tweet_id": "1986079645306179611",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1751232930507063299/1780748286",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2086806975422353409/7JSypnMx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 46,
+          "following_count": 55,
+          "like_count": 6012,
+          "listed_count": 0,
+          "media_count": 11,
+          "tweet_count": 1282
+        },
+        "url": "",
+        "username": "XuHar31002",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

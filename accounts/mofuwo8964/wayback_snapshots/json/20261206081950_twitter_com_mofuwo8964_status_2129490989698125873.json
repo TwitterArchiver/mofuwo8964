@@ -1,0 +1,175 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2129490915446431744"
+      ]
+    },
+    "author_id": "1592719222940962817",
+    "conversation_id": "2129490989698125873",
+    "created_at": "2026-12-06T08:19:50.000Z",
+    "display_text_range": [
+      0,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-06T09:19:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2129490989698125873"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/k3n8Q0LJzH",
+          "end": 40,
+          "expanded_url": "https://x.com/mofuwo8964/status/2129490989698125873/photo/1",
+          "media_key": "3_2129490915446431744",
+          "start": 17,
+          "url": "https://t.co/k3n8Q0LJzH"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129490989698125873",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2129490915446431744"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "卧槽我亲妈真的一点情绪价值不给啊 https://t.co/k3n8Q0LJzH"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1720,
+        "media_key": "3_2129490915446431744",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY14tH-bIAA4S1H.jpg",
+        "width": 949
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129490915446431744"
+          ]
+        },
+        "author_id": "1592719222940962817",
+        "conversation_id": "2129490989698125873",
+        "created_at": "2026-12-06T08:19:50.000Z",
+        "display_text_range": [
+          0,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T09:19:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129490989698125873"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/k3n8Q0LJzH",
+              "end": 40,
+              "expanded_url": "https://x.com/mofuwo8964/status/2129490989698125873/photo/1",
+              "media_key": "3_2129490915446431744",
+              "start": 17,
+              "url": "https://t.co/k3n8Q0LJzH"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129490989698125873",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2129490915446431744"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "卧槽我亲妈真的一点情绪价值不给啊 https://t.co/k3n8Q0LJzH"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-16T03:20:40.000Z",
+        "description": "ひとりごと｜愚痴｜名字可以是迷雾｜迷雾之〇〇@data_syuxchu｜分身@batsu_emotion误ban请联系分身解除TT支持再续前缘，不支持有仇和好",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 22,
+                "username": "data_syuxchu"
+              },
+              {
+                "end": 52,
+                "start": 38,
+                "username": "batsu_emotion"
+              }
+            ]
+          }
+        },
+        "id": "1592719222940962817",
+        "is_identity_verified": false,
+        "location": "你的腋下",
+        "most_recent_tweet_id": "2129490989698125873",
+        "name": "腋窝",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1592719222940962817/1790639257",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117132142358724608/LlgZuaE1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3558,
+          "following_count": 979,
+          "like_count": 5050,
+          "listed_count": 4,
+          "media_count": 280,
+          "tweet_count": 4049
+        },
+        "url": "",
+        "username": "mofuwo8964",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

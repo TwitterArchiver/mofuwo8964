@@ -1,0 +1,278 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2120498289279963137"
+      ]
+    },
+    "author_id": "1592719222940962817",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1364667946291798017",
+          "name": "Study abroad"
+        }
+      }
+    ],
+    "conversation_id": "2120498293457539317",
+    "created_at": "2026-11-11T12:46:04.000Z",
+    "display_text_range": [
+      0,
+      44
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-11T13:46:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2120498293457539317"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/rLws7v3Gmj",
+          "end": 68,
+          "expanded_url": "https://x.com/mofuwo8964/status/2120498293457539317/photo/1",
+          "media_key": "3_2120498289279963137",
+          "start": 45,
+          "url": "https://t.co/rLws7v3Gmj"
+        },
+        {
+          "display_url": "x.com/mofuwo8964/sta…",
+          "end": 92,
+          "expanded_url": "https://twitter.com/mofuwo8964/status/2120305310514741740",
+          "start": 69,
+          "url": "https://t.co/hAIMwvudW6"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120498293457539317",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2120498289279963137"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120305310514741740",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "dy是这个，然后发了的话私信我截图和收款码就好，还我钱来😭还我号来😭😭😭还钱啊😭😭😭😭😭 https://t.co/rLws7v3Gmj https://t.co/hAIMwvudW6"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2120498289279963137",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW2F9Y9bEAEudH9.jpg",
+        "width": 1200
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120498289279963137"
+          ]
+        },
+        "author_id": "1592719222940962817",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1364667946291798017",
+              "name": "Study abroad"
+            }
+          }
+        ],
+        "conversation_id": "2120498293457539317",
+        "created_at": "2026-11-11T12:46:04.000Z",
+        "display_text_range": [
+          0,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T13:46:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120498293457539317"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/rLws7v3Gmj",
+              "end": 68,
+              "expanded_url": "https://x.com/mofuwo8964/status/2120498293457539317/photo/1",
+              "media_key": "3_2120498289279963137",
+              "start": 45,
+              "url": "https://t.co/rLws7v3Gmj"
+            },
+            {
+              "display_url": "x.com/mofuwo8964/sta…",
+              "end": 92,
+              "expanded_url": "https://twitter.com/mofuwo8964/status/2120305310514741740",
+              "start": 69,
+              "url": "https://t.co/hAIMwvudW6"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120498293457539317",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2120498289279963137"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120305310514741740",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "dy是这个，然后发了的话私信我截图和收款码就好，还我钱来😭还我号来😭😭😭还钱啊😭😭😭😭😭 https://t.co/rLws7v3Gmj https://t.co/hAIMwvudW6"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1592719222940962817",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1364667946291798017",
+              "name": "Study abroad"
+            }
+          }
+        ],
+        "conversation_id": "2120305310514741740",
+        "created_at": "2026-11-10T23:59:14.000Z",
+        "display_text_range": [
+          0,
+          143
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T00:59:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120305310514741740"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2120305310514741740",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 6026,
+          "like_count": 94,
+          "quote_count": 0,
+          "reply_count": 9,
+          "retweet_count": 12
+        },
+        "reply_settings": "everyone",
+        "text": "求助，有人能看到吗\n一条五毛（对不起我没有钱）你们能帮我去前亲友的作品下面评论吗，我前亲友不还钱还把我的游戏账号和资源毁了（价值w+）\n对方现在在dy当网红情侣留学博主，我就是很难过很伤心因为他们造我们黄谣开盒我们，可是因为有钱，现在大家都在追捧他们。。\n我房租也还没交，真的过不下去了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-16T03:20:40.000Z",
+        "description": "ひとりごと｜愚痴｜名字可以是迷雾｜迷雾之〇〇@data_syuxchu｜神秘的裏垢@batsu_emotion",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 22,
+                "username": "data_syuxchu"
+              },
+              {
+                "end": 55,
+                "start": 41,
+                "username": "batsu_emotion"
+              }
+            ]
+          }
+        },
+        "id": "1592719222940962817",
+        "is_identity_verified": false,
+        "location": "你的腋下",
+        "most_recent_tweet_id": "2120498293457539317",
+        "name": "腋窝",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1592719222940962817/1790639257",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117132142358724608/LlgZuaE1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3578,
+          "following_count": 986,
+          "like_count": 4853,
+          "listed_count": 4,
+          "media_count": 281,
+          "tweet_count": 3988
+        },
+        "url": "",
+        "username": "mofuwo8964",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

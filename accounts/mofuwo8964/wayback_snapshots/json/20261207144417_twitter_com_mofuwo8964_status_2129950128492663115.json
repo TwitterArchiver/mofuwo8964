@@ -1,0 +1,262 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1592719222940962817",
+    "conversation_id": "2129941346526081425",
+    "created_at": "2026-12-07T14:44:17.000Z",
+    "display_text_range": [
+      13,
+      28
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-07T15:44:17.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129950128492663115"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2100803319404896256",
+          "start": 0,
+          "username": "CycloOoOoOo"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129950128492663115",
+    "in_reply_to_user_id": "2100803319404896256",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129948133341970851",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@CycloOoOoOo 这条我引用了！你点开看看啊啊啊"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1592719222940962817",
+        "conversation_id": "2129941346526081425",
+        "created_at": "2026-12-07T14:44:17.000Z",
+        "display_text_range": [
+          13,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T15:44:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129950128492663115"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2100803319404896256",
+              "start": 0,
+              "username": "CycloOoOoOo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129950128492663115",
+        "in_reply_to_user_id": "2100803319404896256",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129948133341970851",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@CycloOoOoOo 这条我引用了！你点开看看啊啊啊"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2100803319404896256",
+        "conversation_id": "2129941346526081425",
+        "created_at": "2026-12-07T14:36:22.000Z",
+        "display_text_range": [
+          12,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T15:36:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129948133341970851"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1592719222940962817",
+              "start": 0,
+              "username": "mofuwo8964"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "x.com/cyclooooooo/st…",
+              "end": 50,
+              "expanded_url": "https://twitter.com/cyclooooooo/status/2129843442880573543",
+              "start": 27,
+              "url": "https://t.co/hTaRMXPCOd"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129948133341970851",
+        "in_reply_to_user_id": "1592719222940962817",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 28,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129843442880573543",
+            "type": "quoted"
+          },
+          {
+            "id": "2129941346526081425",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@mofuwo8964 唉…我也是如此这般吸取教训… https://t.co/hTaRMXPCOd"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-16T03:20:40.000Z",
+        "description": "ひとりごと｜愚痴｜名字可以是迷雾｜迷雾之〇〇@data_syuxchu｜分身@batsu_emotion误ban请联系分身解除TT支持再续前缘，不支持有仇和好",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 22,
+                "username": "data_syuxchu"
+              },
+              {
+                "end": 52,
+                "start": 38,
+                "username": "batsu_emotion"
+              }
+            ]
+          }
+        },
+        "id": "1592719222940962817",
+        "is_identity_verified": false,
+        "location": "你的腋下",
+        "most_recent_tweet_id": "2129950128492663115",
+        "name": "腋窝",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1592719222940962817/1790639257",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2129893396647120896/Ll5rysN5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3557,
+          "following_count": 977,
+          "like_count": 5059,
+          "listed_count": 4,
+          "media_count": 280,
+          "tweet_count": 4060
+        },
+        "url": "",
+        "username": "mofuwo8964",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-18T04:26:09.000Z",
+        "description": "来主页想私信我应该能看到这里，不爱回无意义私信，不想认识不感兴趣，正常礼貌提问会回复，骚扰拉黑。只是记录健身和生活，不发色情内容，只关注我想关注的人。提问箱⬇️",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/cyclo86441",
+                "end": 23,
+                "expanded_url": "https://ngl.link/cyclo86441",
+                "start": 0,
+                "url": "https://t.co/ac4bEdd2Yz"
+              }
+            ]
+          }
+        },
+        "id": "2100803319404896256",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2129948654668845361",
+        "name": "花开富贵",
+        "pinned_tweet_id": "2112201467121881114",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2100803319404896256/1790963424",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106078997431910400/CFRkheTJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1849,
+          "following_count": 180,
+          "like_count": 5711,
+          "listed_count": 5,
+          "media_count": 265,
+          "tweet_count": 3236
+        },
+        "url": "https://t.co/ac4bEdd2Yz",
+        "username": "CycloOoOoOo",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

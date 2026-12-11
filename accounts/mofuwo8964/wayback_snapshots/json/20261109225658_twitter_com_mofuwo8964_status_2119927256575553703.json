@@ -1,0 +1,276 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1592719222940962817",
+    "conversation_id": "2119927256575553703",
+    "created_at": "2026-11-09T22:56:58.000Z",
+    "display_text_range": [
+      0,
+      24
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-09T23:56:58.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2119927256575553703"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/mofuwo8964/sta…",
+          "end": 48,
+          "expanded_url": "https://twitter.com/mofuwo8964/status/2119926408093008031",
+          "start": 25,
+          "url": "https://t.co/phOIn5K5PP"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119927256575553703",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 1,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119926408093008031",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "前阵子锁推了我真的好无语啊，现在可以还钱了吗？？ https://t.co/phOIn5K5PP"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2119926403231834112",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWt91Paa4AAvOGS.jpg",
+        "width": 1245
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1592719222940962817",
+        "conversation_id": "2119927256575553703",
+        "created_at": "2026-11-09T22:56:58.000Z",
+        "display_text_range": [
+          0,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T23:56:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119927256575553703"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/mofuwo8964/sta…",
+              "end": 48,
+              "expanded_url": "https://twitter.com/mofuwo8964/status/2119926408093008031",
+              "start": 25,
+              "url": "https://t.co/phOIn5K5PP"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119927256575553703",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119926408093008031",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "前阵子锁推了我真的好无语啊，现在可以还钱了吗？？ https://t.co/phOIn5K5PP"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119926403231834112"
+          ]
+        },
+        "author_id": "1592719222940962817",
+        "conversation_id": "2119926408093008031",
+        "created_at": "2026-11-09T22:53:36.000Z",
+        "display_text_range": [
+          0,
+          100
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T23:53:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119926408093008031"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1946149148878852096",
+              "start": 0,
+              "username": "todorokidoya1"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/ABbGTbiQAV",
+              "end": 124,
+              "expanded_url": "https://x.com/mofuwo8964/status/2119926408093008031/photo/1",
+              "media_key": "3_2119926403231834112",
+              "start": 101,
+              "url": "https://t.co/ABbGTbiQAV"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119926408093008031",
+        "in_reply_to_user_id": "1946149148878852096",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2119926403231834112"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 18,
+          "like_count": 1,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "@todorokidoya1 \n你和你女友可以赔钱了吗 住得起30w一个月的大房子别告诉我赔不起我的东西 还钱行不行？黄谣随便你造 先赔钱\n\n顺便回应一下偷拍推友事件呗。为啥和人面基还偷拍别人蛐蛐啊？ https://t.co/ABbGTbiQAV"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-16T03:20:40.000Z",
+        "description": "ひとりごと｜愚痴｜名字可以是迷雾｜迷雾之〇〇@data_syuxchu｜神秘的裏垢@batsu_emotion",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 22,
+                "username": "data_syuxchu"
+              },
+              {
+                "end": 55,
+                "start": 41,
+                "username": "batsu_emotion"
+              }
+            ]
+          }
+        },
+        "id": "1592719222940962817",
+        "is_identity_verified": false,
+        "location": "你的腋下",
+        "most_recent_tweet_id": "2119927256575553703",
+        "name": "腋窝",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1592719222940962817/1790639257",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117132142358724608/LlgZuaE1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3097,
+          "following_count": 983,
+          "like_count": 4842,
+          "listed_count": 4,
+          "media_count": 273,
+          "tweet_count": 3966
+        },
+        "url": "",
+        "username": "mofuwo8964",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-07-18T10:05:17.000Z",
+        "description": "到死为止的人生全部献给你了@Ayanekawaii2\n小号@o0omftft",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 26,
+                "start": 13,
+                "username": "Ayanekawaii2"
+              },
+              {
+                "end": 38,
+                "start": 29,
+                "username": "o0omftft"
+              }
+            ]
+          }
+        },
+        "id": "1946149148878852096",
+        "is_identity_verified": false,
+        "location": "绘画世界",
+        "most_recent_tweet_id": "2119578386859426269",
+        "name": "0o0",
+        "pinned_tweet_id": "2103138248113692692",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1946149148878852096/1753153892",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1947494571715461120/yN7x2Gqe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 529,
+          "following_count": 575,
+          "like_count": 87483,
+          "listed_count": 0,
+          "media_count": 533,
+          "tweet_count": 5566
+        },
+        "url": "",
+        "username": "todorokidoya1",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

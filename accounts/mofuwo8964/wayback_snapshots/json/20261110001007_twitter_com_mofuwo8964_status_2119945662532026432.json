@@ -1,0 +1,408 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2119945657217925120",
+        "3_2119945657155039232",
+        "3_2119945657213743105",
+        "3_2119945657167552512"
+      ]
+    },
+    "author_id": "1592719222940962817",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2119945662532026432",
+    "created_at": "2026-11-10T00:10:07.000Z",
+    "display_text_range": [
+      0,
+      81
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-10T01:10:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2119945662532026432"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1946149148878852096",
+          "start": 0,
+          "username": "todorokidoya1"
+        },
+        {
+          "end": 29,
+          "id": "1786771245750755328",
+          "start": 16,
+          "username": "Ayanekawaii2"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/4MELQfG8iK",
+          "end": 105,
+          "expanded_url": "https://x.com/mofuwo8964/status/2119945662532026432/photo/1",
+          "media_key": "3_2119945657217925120",
+          "start": 82,
+          "url": "https://t.co/4MELQfG8iK"
+        },
+        {
+          "display_url": "pic.x.com/4MELQfG8iK",
+          "end": 105,
+          "expanded_url": "https://x.com/mofuwo8964/status/2119945662532026432/photo/1",
+          "media_key": "3_2119945657155039232",
+          "start": 82,
+          "url": "https://t.co/4MELQfG8iK"
+        },
+        {
+          "display_url": "pic.x.com/4MELQfG8iK",
+          "end": 105,
+          "expanded_url": "https://x.com/mofuwo8964/status/2119945662532026432/photo/1",
+          "media_key": "3_2119945657213743105",
+          "start": 82,
+          "url": "https://t.co/4MELQfG8iK"
+        },
+        {
+          "display_url": "pic.x.com/4MELQfG8iK",
+          "end": 105,
+          "expanded_url": "https://x.com/mofuwo8964/status/2119945662532026432/photo/1",
+          "media_key": "3_2119945657167552512",
+          "start": 82,
+          "url": "https://t.co/4MELQfG8iK"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119945662532026432",
+    "in_reply_to_user_id": "1946149148878852096",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2119945657217925120"
+      },
+      {
+        "media_key": "3_2119945657155039232"
+      },
+      {
+        "media_key": "3_2119945657213743105"
+      },
+      {
+        "media_key": "3_2119945657167552512"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "@todorokidoya1 \n@Ayanekawaii2 \n\n卧槽尼玛你们在抖音上炫富的时候能不能先还钱啊？！你跟我们骂他然后美美和好就不追究了好吧，还钱啊倒是 https://t.co/4MELQfG8iK"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2119945657217925120",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWuPV-GbQAAjdC5.jpg",
+        "width": 1204
+      },
+      {
+        "height": 1710,
+        "media_key": "3_2119945657155039232",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWuPV93bsAAHMW_.jpg",
+        "width": 1290
+      },
+      {
+        "height": 344,
+        "media_key": "3_2119945657213743105",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWuPV-FbcAEYKR8.jpg",
+        "width": 890
+      },
+      {
+        "height": 1418,
+        "media_key": "3_2119945657167552512",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWuPV96aoAA9yJ-.jpg",
+        "width": 1928
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119945657217925120",
+            "3_2119945657155039232",
+            "3_2119945657213743105",
+            "3_2119945657167552512"
+          ]
+        },
+        "author_id": "1592719222940962817",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2119945662532026432",
+        "created_at": "2026-11-10T00:10:07.000Z",
+        "display_text_range": [
+          0,
+          81
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T01:10:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119945662532026432"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1946149148878852096",
+              "start": 0,
+              "username": "todorokidoya1"
+            },
+            {
+              "end": 29,
+              "id": "1786771245750755328",
+              "start": 16,
+              "username": "Ayanekawaii2"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/4MELQfG8iK",
+              "end": 105,
+              "expanded_url": "https://x.com/mofuwo8964/status/2119945662532026432/photo/1",
+              "media_key": "3_2119945657217925120",
+              "start": 82,
+              "url": "https://t.co/4MELQfG8iK"
+            },
+            {
+              "display_url": "pic.x.com/4MELQfG8iK",
+              "end": 105,
+              "expanded_url": "https://x.com/mofuwo8964/status/2119945662532026432/photo/1",
+              "media_key": "3_2119945657155039232",
+              "start": 82,
+              "url": "https://t.co/4MELQfG8iK"
+            },
+            {
+              "display_url": "pic.x.com/4MELQfG8iK",
+              "end": 105,
+              "expanded_url": "https://x.com/mofuwo8964/status/2119945662532026432/photo/1",
+              "media_key": "3_2119945657213743105",
+              "start": 82,
+              "url": "https://t.co/4MELQfG8iK"
+            },
+            {
+              "display_url": "pic.x.com/4MELQfG8iK",
+              "end": 105,
+              "expanded_url": "https://x.com/mofuwo8964/status/2119945662532026432/photo/1",
+              "media_key": "3_2119945657167552512",
+              "start": 82,
+              "url": "https://t.co/4MELQfG8iK"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119945662532026432",
+        "in_reply_to_user_id": "1946149148878852096",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2119945657217925120"
+          },
+          {
+            "media_key": "3_2119945657155039232"
+          },
+          {
+            "media_key": "3_2119945657213743105"
+          },
+          {
+            "media_key": "3_2119945657167552512"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "@todorokidoya1 \n@Ayanekawaii2 \n\n卧槽尼玛你们在抖音上炫富的时候能不能先还钱啊？！你跟我们骂他然后美美和好就不追究了好吧，还钱啊倒是 https://t.co/4MELQfG8iK"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-16T03:20:40.000Z",
+        "description": "ひとりごと｜愚痴｜名字可以是迷雾｜迷雾之〇〇@data_syuxchu｜神秘的裏垢@batsu_emotion",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 22,
+                "username": "data_syuxchu"
+              },
+              {
+                "end": 55,
+                "start": 41,
+                "username": "batsu_emotion"
+              }
+            ]
+          }
+        },
+        "id": "1592719222940962817",
+        "is_identity_verified": false,
+        "location": "你的腋下",
+        "most_recent_tweet_id": "2119945662532026432",
+        "name": "腋窝",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1592719222940962817/1790639257",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117132142358724608/LlgZuaE1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3097,
+          "following_count": 983,
+          "like_count": 4842,
+          "listed_count": 4,
+          "media_count": 276,
+          "tweet_count": 3970
+        },
+        "url": "",
+        "username": "mofuwo8964",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-07-18T10:05:17.000Z",
+        "description": "到死为止的人生全部献给你了@Ayanekawaii2\n小号@o0omftft",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 26,
+                "start": 13,
+                "username": "Ayanekawaii2"
+              },
+              {
+                "end": 38,
+                "start": 29,
+                "username": "o0omftft"
+              }
+            ]
+          }
+        },
+        "id": "1946149148878852096",
+        "is_identity_verified": false,
+        "location": "绘画世界",
+        "most_recent_tweet_id": "2119578386859426269",
+        "name": "0o0",
+        "pinned_tweet_id": "2103138248113692692",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1946149148878852096/1753153892",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1947494571715461120/yN7x2Gqe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 529,
+          "following_count": 575,
+          "like_count": 87512,
+          "listed_count": 0,
+          "media_count": 533,
+          "tweet_count": 5566
+        },
+        "url": "",
+        "username": "todorokidoya1",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-05-04T14:54:06.000Z",
+        "description": "和@todorokidoya1很幸福\n单机中 有缘再见",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 15,
+                "start": 1,
+                "username": "todorokidoya1"
+              }
+            ]
+          }
+        },
+        "id": "1786771245750755328",
+        "is_identity_verified": false,
+        "location": "不死会相逢",
+        "most_recent_tweet_id": "2116447412676071921",
+        "name": "萌小月存档号",
+        "pinned_tweet_id": "2116186560689578178",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1786771245750755328/1780847448",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2089218334667788288/kDANtfwN_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 8,
+          "following_count": 28,
+          "like_count": 2933,
+          "listed_count": 2,
+          "media_count": 342,
+          "tweet_count": 3231
+        },
+        "url": "",
+        "username": "Ayanekawaii2",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

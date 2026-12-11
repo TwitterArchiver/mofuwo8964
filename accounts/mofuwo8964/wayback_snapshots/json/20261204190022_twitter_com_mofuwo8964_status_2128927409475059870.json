@@ -1,0 +1,259 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1592719222940962817",
+    "conversation_id": "2128927409475059870",
+    "created_at": "2026-12-04T19:00:22.000Z",
+    "display_text_range": [
+      0,
+      92
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-04T20:00:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2128927409475059870"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/oyama_journal/…",
+          "end": 116,
+          "expanded_url": "https://twitter.com/oyama_journal/status/2128735075512815826",
+          "start": 93,
+          "url": "https://t.co/xNtRUKHkjN"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128927409475059870",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128735075512815826",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "心声，每次看到一些网络用户的“独立思考”我特么都惊了，寻思这是什么逻辑？没有逻辑的思考真的是特别典的思而不学则殆，不筛选只产出的约等于吃饭造粪的过程，并且还是在人流量多的广场随地排遗， https://t.co/xNtRUKHkjN"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1592719222940962817",
+        "conversation_id": "2128927409475059870",
+        "created_at": "2026-12-04T19:00:22.000Z",
+        "display_text_range": [
+          0,
+          92
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-04T20:00:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128927409475059870"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/oyama_journal/…",
+              "end": 116,
+              "expanded_url": "https://twitter.com/oyama_journal/status/2128735075512815826",
+              "start": 93,
+              "url": "https://t.co/xNtRUKHkjN"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128927409475059870",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128735075512815826",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "心声，每次看到一些网络用户的“独立思考”我特么都惊了，寻思这是什么逻辑？没有逻辑的思考真的是特别典的思而不学则殆，不筛选只产出的约等于吃饭造粪的过程，并且还是在人流量多的广场随地排遗， https://t.co/xNtRUKHkjN"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2031216746502533120",
+        "conversation_id": "2128735075512815826",
+        "created_at": "2026-12-04T06:16:06.000Z",
+        "display_text_range": [
+          0,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-04T07:16:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128735075512815826"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2128735075512815826",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 30,
+          "impression_count": 25820,
+          "like_count": 755,
+          "quote_count": 23,
+          "reply_count": 55,
+          "retweet_count": 54
+        },
+        "reply_settings": "everyone",
+        "text": "我真的特别害怕那种不读书还爱思考的人"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-16T03:20:40.000Z",
+        "description": "ひとりごと｜愚痴｜名字可以是迷雾｜迷雾之〇〇@data_syuxchu｜分身@batsu_emotion误ban请联系分身解除TT支持再续前缘，不支持有仇和好",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 22,
+                "username": "data_syuxchu"
+              },
+              {
+                "end": 52,
+                "start": 38,
+                "username": "batsu_emotion"
+              }
+            ]
+          }
+        },
+        "id": "1592719222940962817",
+        "is_identity_verified": false,
+        "location": "你的腋下",
+        "most_recent_tweet_id": "2128927409475059870",
+        "name": "腋窝",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1592719222940962817/1790639257",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117132142358724608/LlgZuaE1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3559,
+          "following_count": 979,
+          "like_count": 5046,
+          "listed_count": 4,
+          "media_count": 275,
+          "tweet_count": 4039
+        },
+        "url": "",
+        "username": "mofuwo8964",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-10T03:53:28.000Z",
+        "description": "📚以禁毒、法律教育及损害减少 （harm reduction）为目的，通过非世俗及去道德的理念，追求真实的知识\n与反馈。\n\nTg频道\nhttps://t.co/hA2mF2O8UY\nDc交流群\nhttps://t.co/LUyYiEXLXn\n\n提问箱:https://t.co/Sfk3xJ39gG",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/OyamaJournal",
+                "end": 90,
+                "expanded_url": "http://t.me/OyamaJournal",
+                "start": 67,
+                "url": "https://t.co/hA2mF2O8UY"
+              },
+              {
+                "display_url": "discord.gg/XmNt8AXCEb",
+                "end": 120,
+                "expanded_url": "http://discord.gg/XmNt8AXCEb",
+                "start": 97,
+                "url": "https://t.co/LUyYiEXLXn"
+              },
+              {
+                "display_url": "ngl.link/oyama_journal",
+                "end": 149,
+                "expanded_url": "https://ngl.link/oyama_journal",
+                "start": 126,
+                "url": "https://t.co/Sfk3xJ39gG"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/oyama_journal",
+                "end": 23,
+                "expanded_url": "https://ngl.link/oyama_journal",
+                "start": 0,
+                "url": "https://t.co/Sfk3xJ2Br8"
+              }
+            ]
+          }
+        },
+        "id": "2031216746502533120",
+        "is_identity_verified": false,
+        "location": "在你心中",
+        "most_recent_tweet_id": "2128836612935270528",
+        "name": "+.Oyama Journal.+",
+        "pinned_tweet_id": "2126488290450972784",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2031216746502533120/1795957147",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2127563337793998848/sJ7ft8Pe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5213,
+          "following_count": 7499,
+          "like_count": 1657,
+          "listed_count": 7,
+          "media_count": 70,
+          "tweet_count": 1682
+        },
+        "url": "https://t.co/Sfk3xJ2Br8",
+        "username": "Oyama_Journal",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

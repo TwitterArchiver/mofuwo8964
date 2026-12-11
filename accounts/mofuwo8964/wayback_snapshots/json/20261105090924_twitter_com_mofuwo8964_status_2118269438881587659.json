@@ -1,0 +1,305 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1592719222940962817",
+    "conversation_id": "2118269438881587659",
+    "created_at": "2026-11-05T09:09:24.000Z",
+    "display_text_range": [
+      0,
+      25
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-05T10:09:24.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2118269438881587659"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2035973788995895296",
+          "start": 0,
+          "username": "Kamess120506"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "x.com/wshen6416/stat…",
+          "end": 49,
+          "expanded_url": "https://twitter.com/wshen6416/status/2118034393164140657",
+          "start": 26,
+          "url": "https://t.co/sdLcYYhrWC"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118269438881587659",
+    "in_reply_to_user_id": "2035973788995895296",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118034393164140657",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Kamess120506  反而让我想到了一双人 https://t.co/sdLcYYhrWC"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1216,
+        "media_key": "3_2118034386759360512",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWTFDYzaoAAdMfG.jpg",
+        "width": 1079
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1592719222940962817",
+        "conversation_id": "2118269438881587659",
+        "created_at": "2026-11-05T09:09:24.000Z",
+        "display_text_range": [
+          0,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T10:09:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118269438881587659"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2035973788995895296",
+              "start": 0,
+              "username": "Kamess120506"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "x.com/wshen6416/stat…",
+              "end": 49,
+              "expanded_url": "https://twitter.com/wshen6416/status/2118034393164140657",
+              "start": 26,
+              "url": "https://t.co/sdLcYYhrWC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118269438881587659",
+        "in_reply_to_user_id": "2035973788995895296",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118034393164140657",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Kamess120506  反而让我想到了一双人 https://t.co/sdLcYYhrWC"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118034386759360512"
+          ]
+        },
+        "author_id": "1907754315596595200",
+        "conversation_id": "2118034393164140657",
+        "created_at": "2026-11-04T17:35:25.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T18:35:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118034393164140657"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/9dvoGn8Zv4",
+              "end": 23,
+              "expanded_url": "https://x.com/wshen6416/status/2118034393164140657/photo/1",
+              "media_key": "3_2118034386759360512",
+              "start": 0,
+              "url": "https://t.co/9dvoGn8Zv4"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118034393164140657",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2118034386759360512"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 189,
+          "impression_count": 96863,
+          "like_count": 1861,
+          "quote_count": 20,
+          "reply_count": 40,
+          "retweet_count": 121
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/9dvoGn8Zv4"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-16T03:20:40.000Z",
+        "description": "ひとりごと｜愚痴｜名字可以是迷雾｜迷雾之〇〇@data_syuxchu｜神秘的裏垢@batsu_emotion",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 22,
+                "username": "data_syuxchu"
+              },
+              {
+                "end": 55,
+                "start": 41,
+                "username": "batsu_emotion"
+              }
+            ]
+          }
+        },
+        "id": "1592719222940962817",
+        "is_identity_verified": false,
+        "location": "你的腋下",
+        "most_recent_tweet_id": "2118269438881587659",
+        "name": "腋窝",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1592719222940962817/1790639257",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117132142358724608/LlgZuaE1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3104,
+          "following_count": 988,
+          "like_count": 4834,
+          "listed_count": 4,
+          "media_count": 274,
+          "tweet_count": 3941
+        },
+        "url": "",
+        "username": "mofuwo8964",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-23T06:56:02.000Z",
+        "description": "@Ayanekawaii2宿敌就是妻子啊，宿敌是不可以变成妻子的，变成妻子了你就再也不能坦率地看着宿敌的眼睛再和他说我要杀了你了。。如果变成妻子了你们就只能在夜晚一起缩在被子里再钻进欲望与爱的温床了。。所以宿敌只能是妻子。。哦不。。。。我是说。。。所以妻子只能是宿敌。。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 0,
+                "username": "Ayanekawaii2"
+              }
+            ]
+          }
+        },
+        "id": "2035973788995895296",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118202669743620126",
+        "name": "雨落飘带",
+        "pinned_tweet_id": "2116827793623519256",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2035973788995895296/1774249240",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2035974853371760640/2KYX2D4o_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 64,
+          "following_count": 60,
+          "like_count": 2612,
+          "listed_count": 0,
+          "media_count": 38,
+          "tweet_count": 532
+        },
+        "url": "",
+        "username": "Kamess120506",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-04-03T11:18:53.000Z",
+        "description": "籍贯:陕西省富平县\n地址:北京市西城区西华门大街28号\n身份证:110101195306153019\n血型:AB型\n看不惯我的粉蛆随时来北京市西城区西华门大街28号找我🤣",
+        "id": "1907754315596595200",
+        "is_identity_verified": false,
+        "location": "北京市西城区西华门大街28号",
+        "most_recent_tweet_id": "2118034644344144337",
+        "name": "2块钱人参享受者",
+        "pinned_tweet_id": "2115441391526728055",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1907754315596595200/1769968992",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2071963253480075264/ALr94Z0Q_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 292,
+          "following_count": 247,
+          "like_count": 43163,
+          "listed_count": 1,
+          "media_count": 2115,
+          "tweet_count": 3037
+        },
+        "url": "",
+        "username": "wshen6416",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

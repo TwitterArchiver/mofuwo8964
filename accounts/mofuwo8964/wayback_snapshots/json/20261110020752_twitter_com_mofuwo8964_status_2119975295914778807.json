@@ -1,0 +1,175 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2119975291863093248"
+      ]
+    },
+    "author_id": "1592719222940962817",
+    "conversation_id": "2119975295914778807",
+    "created_at": "2026-11-10T02:07:52.000Z",
+    "display_text_range": [
+      0,
+      7
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-10T03:07:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2119975295914778807"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/n7JqXlTIK7",
+          "end": 31,
+          "expanded_url": "https://x.com/mofuwo8964/status/2119975295914778807/photo/1",
+          "media_key": "3_2119975291863093248",
+          "start": 8,
+          "url": "https://t.co/n7JqXlTIK7"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119975295914778807",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2119975291863093248"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "玩原神的真魔了 https://t.co/n7JqXlTIK7"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1677,
+        "media_key": "3_2119975291863093248",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWuqS7wa0AA90V3.jpg",
+        "width": 997
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119975291863093248"
+          ]
+        },
+        "author_id": "1592719222940962817",
+        "conversation_id": "2119975295914778807",
+        "created_at": "2026-11-10T02:07:52.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T03:07:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119975295914778807"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/n7JqXlTIK7",
+              "end": 31,
+              "expanded_url": "https://x.com/mofuwo8964/status/2119975295914778807/photo/1",
+              "media_key": "3_2119975291863093248",
+              "start": 8,
+              "url": "https://t.co/n7JqXlTIK7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119975295914778807",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2119975291863093248"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "玩原神的真魔了 https://t.co/n7JqXlTIK7"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-16T03:20:40.000Z",
+        "description": "ひとりごと｜愚痴｜名字可以是迷雾｜迷雾之〇〇@data_syuxchu｜神秘的裏垢@batsu_emotion",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 22,
+                "username": "data_syuxchu"
+              },
+              {
+                "end": 55,
+                "start": 41,
+                "username": "batsu_emotion"
+              }
+            ]
+          }
+        },
+        "id": "1592719222940962817",
+        "is_identity_verified": false,
+        "location": "你的腋下",
+        "most_recent_tweet_id": "2119975295914778807",
+        "name": "腋窝",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1592719222940962817/1790639257",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117132142358724608/LlgZuaE1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3097,
+          "following_count": 984,
+          "like_count": 4843,
+          "listed_count": 4,
+          "media_count": 278,
+          "tweet_count": 3978
+        },
+        "url": "",
+        "username": "mofuwo8964",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

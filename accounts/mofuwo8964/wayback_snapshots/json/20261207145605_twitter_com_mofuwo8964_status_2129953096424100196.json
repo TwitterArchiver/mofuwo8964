@@ -1,0 +1,227 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2129953091965607936"
+      ]
+    },
+    "author_id": "1592719222940962817",
+    "conversation_id": "2129944210375868735",
+    "created_at": "2026-12-07T14:56:05.000Z",
+    "display_text_range": [
+      0,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-07T15:56:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129953096424100196"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/BStK7BLEZp",
+          "end": 41,
+          "expanded_url": "https://x.com/mofuwo8964/status/2129953096424100196/photo/1",
+          "media_key": "3_2129953091965607936",
+          "start": 18,
+          "url": "https://t.co/BStK7BLEZp"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129953096424100196",
+    "in_reply_to_user_id": "1592719222940962817",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2129953091965607936"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129944210375868735",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "还我四百块，我靠我啥时候送你假货了 https://t.co/BStK7BLEZp"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1306,
+        "media_key": "3_2129953091965607936",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY8dDVra4AA_kMS.jpg",
+        "width": 1290
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129953091965607936"
+          ]
+        },
+        "author_id": "1592719222940962817",
+        "conversation_id": "2129944210375868735",
+        "created_at": "2026-12-07T14:56:05.000Z",
+        "display_text_range": [
+          0,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T15:56:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129953096424100196"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/BStK7BLEZp",
+              "end": 41,
+              "expanded_url": "https://x.com/mofuwo8964/status/2129953096424100196/photo/1",
+              "media_key": "3_2129953091965607936",
+              "start": 18,
+              "url": "https://t.co/BStK7BLEZp"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129953096424100196",
+        "in_reply_to_user_id": "1592719222940962817",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2129953091965607936"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129944210375868735",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "还我四百块，我靠我啥时候送你假货了 https://t.co/BStK7BLEZp"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1592719222940962817",
+        "conversation_id": "2129944210375868735",
+        "created_at": "2026-12-07T14:20:46.000Z",
+        "display_text_range": [
+          0,
+          99
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T15:20:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129944210375868735"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2129944210375868735",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 472,
+          "like_count": 22,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我真有点火了，我给好几个朋友送过很多次衣服了，每次不说送很珍贵的但都送的是正品啊。我自己都会穿仿品的情况下，送了你一件正品，收的时候说自己好开心呀背后嘴我送你假货，然而只是你孤陋寡闻没见过这个款呀😁"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-16T03:20:40.000Z",
+        "description": "ひとりごと｜愚痴｜名字可以是迷雾｜迷雾之〇〇@data_syuxchu｜分身@batsu_emotion误ban请联系分身解除TT支持再续前缘，不支持有仇和好",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 22,
+                "username": "data_syuxchu"
+              },
+              {
+                "end": 52,
+                "start": 38,
+                "username": "batsu_emotion"
+              }
+            ]
+          }
+        },
+        "id": "1592719222940962817",
+        "is_identity_verified": false,
+        "location": "你的腋下",
+        "most_recent_tweet_id": "2129953096424100196",
+        "name": "腋窝",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1592719222940962817/1790639257",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2129893396647120896/Ll5rysN5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3557,
+          "following_count": 977,
+          "like_count": 5060,
+          "listed_count": 4,
+          "media_count": 281,
+          "tweet_count": 4064
+        },
+        "url": "",
+        "username": "mofuwo8964",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

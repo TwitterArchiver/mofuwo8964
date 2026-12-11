@@ -1,0 +1,352 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1592719222940962817",
+    "conversation_id": "2119945662532026432",
+    "created_at": "2026-11-10T01:47:17.000Z",
+    "display_text_range": [
+      41,
+      52
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-10T02:47:17.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119970115538272695"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "356857217",
+          "start": 0,
+          "username": "Gorzewaros"
+        },
+        {
+          "end": 26,
+          "id": "1946149148878852096",
+          "start": 12,
+          "username": "todorokidoya1"
+        },
+        {
+          "end": 40,
+          "id": "1786771245750755328",
+          "start": 27,
+          "username": "Ayanekawaii2"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119970115538272695",
+    "in_reply_to_user_id": "356857217",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119968296779096289",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Gorzewaros @todorokidoya1 @Ayanekawaii2 你被人卷走几千块你也急"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1592719222940962817",
+        "conversation_id": "2119945662532026432",
+        "created_at": "2026-11-10T01:47:17.000Z",
+        "display_text_range": [
+          41,
+          52
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T02:47:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119970115538272695"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "356857217",
+              "start": 0,
+              "username": "Gorzewaros"
+            },
+            {
+              "end": 26,
+              "id": "1946149148878852096",
+              "start": 12,
+              "username": "todorokidoya1"
+            },
+            {
+              "end": 40,
+              "id": "1786771245750755328",
+              "start": 27,
+              "username": "Ayanekawaii2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119970115538272695",
+        "in_reply_to_user_id": "356857217",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119968296779096289",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Gorzewaros @todorokidoya1 @Ayanekawaii2 你被人卷走几千块你也急"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "356857217",
+        "conversation_id": "2119945662532026432",
+        "created_at": "2026-11-10T01:40:03.000Z",
+        "display_text_range": [
+          41,
+          46
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T02:40:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119968296779096289"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1592719222940962817",
+              "start": 0,
+              "username": "mofuwo8964"
+            },
+            {
+              "end": 26,
+              "id": "1946149148878852096",
+              "start": 12,
+              "username": "todorokidoya1"
+            },
+            {
+              "end": 40,
+              "id": "1786771245750755328",
+              "start": 27,
+              "username": "Ayanekawaii2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119968296779096289",
+        "in_reply_to_user_id": "1592719222940962817",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 5,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119945662532026432",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@mofuwo8964 @todorokidoya1 @Ayanekawaii2 贵圈真乱😅"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-16T03:20:40.000Z",
+        "description": "ひとりごと｜愚痴｜名字可以是迷雾｜迷雾之〇〇@data_syuxchu｜神秘的裏垢@batsu_emotion",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 22,
+                "username": "data_syuxchu"
+              },
+              {
+                "end": 55,
+                "start": 41,
+                "username": "batsu_emotion"
+              }
+            ]
+          }
+        },
+        "id": "1592719222940962817",
+        "is_identity_verified": false,
+        "location": "你的腋下",
+        "most_recent_tweet_id": "2119970115538272695",
+        "name": "腋窝",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1592719222940962817/1790639257",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117132142358724608/LlgZuaE1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3097,
+          "following_count": 984,
+          "like_count": 4843,
+          "listed_count": 4,
+          "media_count": 277,
+          "tweet_count": 3977
+        },
+        "url": "",
+        "username": "mofuwo8964",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2011-08-17T13:43:56.000Z",
+        "description": "ヘブバン最高！如果你被我吐槽了，那一定是你的问题",
+        "id": "356857217",
+        "is_identity_verified": false,
+        "location": "Tokyo-to, Japan",
+        "most_recent_tweet_id": "2119969754446512481",
+        "name": "NSX",
+        "pinned_tweet_id": "1993221774214148427",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/356857217/1758549116",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/679279971890683904/zo_kP38m_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 282,
+          "following_count": 159,
+          "like_count": 3769,
+          "listed_count": 3,
+          "media_count": 1309,
+          "tweet_count": 17825
+        },
+        "url": "",
+        "username": "Gorzewaros",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-07-18T10:05:17.000Z",
+        "description": "到死为止的人生全部献给你了@Ayanekawaii2\n小号@o0omftft",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 26,
+                "start": 13,
+                "username": "Ayanekawaii2"
+              },
+              {
+                "end": 38,
+                "start": 29,
+                "username": "o0omftft"
+              }
+            ]
+          }
+        },
+        "id": "1946149148878852096",
+        "is_identity_verified": false,
+        "location": "绘画世界",
+        "most_recent_tweet_id": "2119969008577593368",
+        "name": "0o0",
+        "pinned_tweet_id": "2103138248113692692",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1946149148878852096/1753153892",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1947494571715461120/yN7x2Gqe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 529,
+          "following_count": 576,
+          "like_count": 87554,
+          "listed_count": 0,
+          "media_count": 533,
+          "tweet_count": 5567
+        },
+        "url": "",
+        "username": "todorokidoya1",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-05-04T14:54:06.000Z",
+        "description": "和@todorokidoya1很幸福\n单机中 有缘再见",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 15,
+                "start": 1,
+                "username": "todorokidoya1"
+              }
+            ]
+          }
+        },
+        "id": "1786771245750755328",
+        "is_identity_verified": false,
+        "location": "不死会相逢",
+        "most_recent_tweet_id": "2116447412676071921",
+        "name": "萌小月存档号",
+        "pinned_tweet_id": "2116186560689578178",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1786771245750755328/1780847448",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2089218334667788288/kDANtfwN_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 8,
+          "following_count": 28,
+          "like_count": 2933,
+          "listed_count": 2,
+          "media_count": 342,
+          "tweet_count": 3231
+        },
+        "url": "",
+        "username": "Ayanekawaii2",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

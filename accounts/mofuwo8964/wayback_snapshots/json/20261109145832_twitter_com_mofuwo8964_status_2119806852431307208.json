@@ -1,0 +1,225 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1592719222940962817",
+    "conversation_id": "2119806852431307208",
+    "created_at": "2026-11-09T14:58:32.000Z",
+    "display_text_range": [
+      0,
+      56
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-09T15:58:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2119806852431307208"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/mofuwo8964/sta…",
+          "end": 80,
+          "expanded_url": "https://twitter.com/mofuwo8964/status/2074423455639056445",
+          "start": 57,
+          "url": "https://t.co/UeRMm4UwRR"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119806852431307208",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2074423455639056445",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我已经四个月没化过妆了 现在也不知道买这些有什么意义 回首过去真是满目疮痍啊懂我意思吗 谁把我的人生炮击了orz https://t.co/UeRMm4UwRR"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1520,
+        "media_key": "3_2074423450555527168",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HMnVIzQaMAAvSng.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1592719222940962817",
+        "conversation_id": "2119806852431307208",
+        "created_at": "2026-11-09T14:58:32.000Z",
+        "display_text_range": [
+          0,
+          56
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T15:58:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119806852431307208"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/mofuwo8964/sta…",
+              "end": 80,
+              "expanded_url": "https://twitter.com/mofuwo8964/status/2074423455639056445",
+              "start": 57,
+              "url": "https://t.co/UeRMm4UwRR"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119806852431307208",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2074423455639056445",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我已经四个月没化过妆了 现在也不知道买这些有什么意义 回首过去真是满目疮痍啊懂我意思吗 谁把我的人生炮击了orz https://t.co/UeRMm4UwRR"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2074423450555527168"
+          ]
+        },
+        "author_id": "1592719222940962817",
+        "conversation_id": "2074423455639056445",
+        "created_at": "2026-07-07T09:21:07.000Z",
+        "display_text_range": [
+          0,
+          61
+        ],
+        "edit_controls": {
+          "editable_until": "2026-07-07T10:21:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2074423455639056445"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/r96h37NNY0",
+              "end": 85,
+              "expanded_url": "https://x.com/mofuwo8964/status/2074423455639056445/photo/1",
+              "media_key": "3_2074423450555527168",
+              "start": 62,
+              "url": "https://t.co/r96h37NNY0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2074423455639056445",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2074423450555527168"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1068,
+          "like_count": 27,
+          "quote_count": 1,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "不知道说什么好总之就是终于拿到手了，但我现在已经不太喜欢把自己往这么甜打扮了 应该说是分身乏术连打扮自己的力气也没了= = https://t.co/r96h37NNY0"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-16T03:20:40.000Z",
+        "description": "ひとりごと｜愚痴｜名字可以是迷雾｜迷雾之〇〇@data_syuxchu｜神秘的裏垢@batsu_emotion",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 22,
+                "username": "data_syuxchu"
+              },
+              {
+                "end": 55,
+                "start": 41,
+                "username": "batsu_emotion"
+              }
+            ]
+          }
+        },
+        "id": "1592719222940962817",
+        "is_identity_verified": false,
+        "location": "你的腋下",
+        "most_recent_tweet_id": "2119806852431307208",
+        "name": "腋窝",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1592719222940962817/1790639257",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117132142358724608/LlgZuaE1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3097,
+          "following_count": 983,
+          "like_count": 4837,
+          "listed_count": 4,
+          "media_count": 272,
+          "tweet_count": 3954
+        },
+        "url": "",
+        "username": "mofuwo8964",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

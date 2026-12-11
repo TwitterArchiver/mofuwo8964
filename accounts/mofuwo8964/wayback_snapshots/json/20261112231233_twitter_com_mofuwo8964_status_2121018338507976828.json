@@ -1,0 +1,221 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1592719222940962817",
+    "conversation_id": "2120939905266380961",
+    "created_at": "2026-11-12T23:12:33.000Z",
+    "display_text_range": [
+      16,
+      31
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-13T00:12:33.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121018338507976828"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1708900742894067712",
+          "start": 0,
+          "username": "happycatty0403"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121018338507976828",
+    "in_reply_to_user_id": "1708900742894067712",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120939905266380961",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@happycatty0403 这波是混合拳，你室友是正常人吗"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1592719222940962817",
+        "conversation_id": "2120939905266380961",
+        "created_at": "2026-11-12T23:12:33.000Z",
+        "display_text_range": [
+          16,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T00:12:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121018338507976828"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1708900742894067712",
+              "start": 0,
+              "username": "happycatty0403"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121018338507976828",
+        "in_reply_to_user_id": "1708900742894067712",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120939905266380961",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@happycatty0403 这波是混合拳，你室友是正常人吗"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1708900742894067712",
+        "conversation_id": "2120939905266380961",
+        "created_at": "2026-11-12T18:00:53.000Z",
+        "display_text_range": [
+          0,
+          131
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T19:00:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120939905266380961"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2120939905266380961",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 1040,
+          "like_count": 17,
+          "quote_count": 0,
+          "reply_count": 9,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "我室友真的打拳打疯了，她自己高中的时候就开始谈恋爱，却跟我说二十八九岁事业稳定前谈恋爱就是恋爱脑不清醒不独立不理智，她自己今年过年就要和男朋友订婚了，却说我想在26岁左右结婚早婚早育是娇妻以后会过得很惨，她自己和男朋友消费三七开，却跟我说女性要独立不aa就是卖的"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-16T03:20:40.000Z",
+        "description": "ひとりごと｜愚痴｜名字可以是迷雾｜迷雾之〇〇@data_syuxchu｜神秘的裏垢@batsu_emotion",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 22,
+                "username": "data_syuxchu"
+              },
+              {
+                "end": 55,
+                "start": 41,
+                "username": "batsu_emotion"
+              }
+            ]
+          }
+        },
+        "id": "1592719222940962817",
+        "is_identity_verified": false,
+        "location": "你的腋下",
+        "most_recent_tweet_id": "2121018338507976828",
+        "name": "腋窝",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1592719222940962817/1790639257",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117132142358724608/LlgZuaE1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3574,
+          "following_count": 987,
+          "like_count": 4864,
+          "listed_count": 4,
+          "media_count": 276,
+          "tweet_count": 3998
+        },
+        "url": "",
+        "username": "mofuwo8964",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-10-02T17:44:27.000Z",
+        "description": "07大四/ESFJ/🚪88不聊骚不陪聊不约炮 正常交友！/山东老农在纽约/日常碎碎念📒/偶尔发美食教程🍲/互关请私信 但不互空白号",
+        "id": "1708900742894067712",
+        "is_identity_verified": false,
+        "location": "4.03km",
+        "most_recent_tweet_id": "2120991510481293380",
+        "name": "小猫大厨",
+        "pinned_tweet_id": "1985044981619265843",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1708900742894067712/1744101692",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1909526944972259332/TLmDftg1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 770,
+          "following_count": 50,
+          "like_count": 1400,
+          "listed_count": 1,
+          "media_count": 74,
+          "tweet_count": 1347
+        },
+        "url": "",
+        "username": "happycatty0403",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

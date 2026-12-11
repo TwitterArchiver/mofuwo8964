@@ -1,0 +1,285 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1592719222940962817",
+    "conversation_id": "2120567987107488235",
+    "created_at": "2026-11-11T17:23:01.000Z",
+    "display_text_range": [
+      0,
+      86
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-11T18:23:01.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2120567987107488235"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/mofuwo8964/sta…",
+          "end": 110,
+          "expanded_url": "https://twitter.com/mofuwo8964/status/2120499450611458048",
+          "start": 87,
+          "url": "https://t.co/fdPS5js7i1"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120567987107488235",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120499450611458048",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "最新进展：已经把评论删了开了一键防护，大家散了吧，然后谢谢帮我说话的宝宝，其实准确来说不是欠钱而是毁号，号里的充值货币差不多200块钱 但是道具比较值钱，很多绝版的orz。 https://t.co/fdPS5js7i1"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2120499445393711104",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW2HAr0a4AA6wAm.jpg",
+        "width": 1206
+      },
+      {
+        "height": 1680,
+        "media_key": "3_2120499445364412417",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW2HArtb0AEnrO5.jpg",
+        "width": 1125
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1592719222940962817",
+        "conversation_id": "2120567987107488235",
+        "created_at": "2026-11-11T17:23:01.000Z",
+        "display_text_range": [
+          0,
+          86
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T18:23:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120567987107488235"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/mofuwo8964/sta…",
+              "end": 110,
+              "expanded_url": "https://twitter.com/mofuwo8964/status/2120499450611458048",
+              "start": 87,
+              "url": "https://t.co/fdPS5js7i1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120567987107488235",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120499450611458048",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "最新进展：已经把评论删了开了一键防护，大家散了吧，然后谢谢帮我说话的宝宝，其实准确来说不是欠钱而是毁号，号里的充值货币差不多200块钱 但是道具比较值钱，很多绝版的orz。 https://t.co/fdPS5js7i1"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120499445393711104",
+            "3_2120499445364412417"
+          ]
+        },
+        "author_id": "1592719222940962817",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1364667946291798017",
+              "name": "Study abroad"
+            }
+          }
+        ],
+        "conversation_id": "2120499450611458048",
+        "created_at": "2026-11-11T12:50:40.000Z",
+        "display_text_range": [
+          0,
+          97
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T13:50:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120499450611458048"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 77,
+              "id": "2024561362874355717",
+              "start": 63,
+              "username": "batsu_emotion"
+            },
+            {
+              "end": 92,
+              "id": "2035973788995895296",
+              "start": 79,
+              "username": "Kamess120506"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/7cbffpREoe",
+              "end": 121,
+              "expanded_url": "https://x.com/mofuwo8964/status/2120499450611458048/photo/1",
+              "media_key": "3_2120499445393711104",
+              "start": 98,
+              "url": "https://t.co/7cbffpREoe"
+            },
+            {
+              "display_url": "pic.x.com/7cbffpREoe",
+              "end": 121,
+              "expanded_url": "https://x.com/mofuwo8964/status/2120499450611458048/photo/1",
+              "media_key": "3_2120499445364412417",
+              "start": 98,
+              "url": "https://t.co/7cbffpREoe"
+            },
+            {
+              "display_url": "x.com/mofuwo8964/sta…",
+              "end": 145,
+              "expanded_url": "https://twitter.com/mofuwo8964/status/2120305310514741740",
+              "start": 122,
+              "url": "https://t.co/hAIMwvudW6"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120499450611458048",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2120499445393711104"
+          },
+          {
+            "media_key": "3_2120499445364412417"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 15,
+          "impression_count": 16662,
+          "like_count": 73,
+          "quote_count": 1,
+          "reply_count": 13,
+          "retweet_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120305310514741740",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "是这条这个人。。然后帮我发的宝宝可以带着截图和收款码来找我，，这条抖音全是炫富内容，真没有钱赔吗。。。\n然后这人做的事情可以看@batsu_emotion \n@Kamess120506  的主页 https://t.co/7cbffpREoe https://t.co/hAIMwvudW6"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-16T03:20:40.000Z",
+        "description": "ひとりごと｜愚痴｜名字可以是迷雾｜迷雾之〇〇@data_syuxchu｜神秘的裏垢@batsu_emotion",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 22,
+                "username": "data_syuxchu"
+              },
+              {
+                "end": 55,
+                "start": 41,
+                "username": "batsu_emotion"
+              }
+            ]
+          }
+        },
+        "id": "1592719222940962817",
+        "is_identity_verified": false,
+        "location": "你的腋下",
+        "most_recent_tweet_id": "2120567987107488235",
+        "name": "腋窝",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1592719222940962817/1790639257",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117132142358724608/LlgZuaE1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3577,
+          "following_count": 987,
+          "like_count": 4860,
+          "listed_count": 4,
+          "media_count": 282,
+          "tweet_count": 3993
+        },
+        "url": "",
+        "username": "mofuwo8964",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

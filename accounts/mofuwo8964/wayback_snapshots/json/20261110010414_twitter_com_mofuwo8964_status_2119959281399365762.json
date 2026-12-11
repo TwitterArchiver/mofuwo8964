@@ -1,0 +1,125 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1592719222940962817",
+    "conversation_id": "2119959281399365762",
+    "created_at": "2026-11-10T01:04:14.000Z",
+    "display_text_range": [
+      0,
+      139
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-10T02:04:14.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2119959281399365762"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2119959281399365762",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "那个地雷妹跟我们抱怨原生家庭差，但一个月房租就一万五rmb了，今天迪士尼明天旅游后天吃很贵的甜品，eju考了个180哭爹妈压力自己学习。\n找了个对象住自己家白嫖，做爱不戴套怕怀孕这种事跟爹妈说，他们劝你放宽心别害怕，劝你远离这种白嫖男；你反手把爹妈挂网上骂老害。卧槽这地雷妹魔了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1592719222940962817",
+        "conversation_id": "2119959281399365762",
+        "created_at": "2026-11-10T01:04:14.000Z",
+        "display_text_range": [
+          0,
+          139
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T02:04:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119959281399365762"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2119959281399365762",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "那个地雷妹跟我们抱怨原生家庭差，但一个月房租就一万五rmb了，今天迪士尼明天旅游后天吃很贵的甜品，eju考了个180哭爹妈压力自己学习。\n找了个对象住自己家白嫖，做爱不戴套怕怀孕这种事跟爹妈说，他们劝你放宽心别害怕，劝你远离这种白嫖男；你反手把爹妈挂网上骂老害。卧槽这地雷妹魔了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-16T03:20:40.000Z",
+        "description": "ひとりごと｜愚痴｜名字可以是迷雾｜迷雾之〇〇@data_syuxchu｜神秘的裏垢@batsu_emotion",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 22,
+                "username": "data_syuxchu"
+              },
+              {
+                "end": 55,
+                "start": 41,
+                "username": "batsu_emotion"
+              }
+            ]
+          }
+        },
+        "id": "1592719222940962817",
+        "is_identity_verified": false,
+        "location": "你的腋下",
+        "most_recent_tweet_id": "2119959281399365762",
+        "name": "腋窝",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1592719222940962817/1790639257",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117132142358724608/LlgZuaE1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3097,
+          "following_count": 984,
+          "like_count": 4842,
+          "listed_count": 4,
+          "media_count": 277,
+          "tweet_count": 3976
+        },
+        "url": "",
+        "username": "mofuwo8964",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

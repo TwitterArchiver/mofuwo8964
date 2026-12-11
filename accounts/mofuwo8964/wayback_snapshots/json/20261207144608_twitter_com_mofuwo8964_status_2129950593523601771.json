@@ -1,0 +1,250 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1592719222940962817",
+    "conversation_id": "2129944210375868735",
+    "created_at": "2026-12-07T14:46:08.000Z",
+    "display_text_range": [
+      9,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-07T15:46:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129950593523601771"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "1696554664068788225",
+          "start": 0,
+          "username": "qxioyyy"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129950593523601771",
+    "in_reply_to_user_id": "1696554664068788225",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129946674642768319",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@qxioyyy 交友不慎啊（已绝交"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1592719222940962817",
+        "conversation_id": "2129944210375868735",
+        "created_at": "2026-12-07T14:46:08.000Z",
+        "display_text_range": [
+          9,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T15:46:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129950593523601771"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1696554664068788225",
+              "start": 0,
+              "username": "qxioyyy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129950593523601771",
+        "in_reply_to_user_id": "1696554664068788225",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129946674642768319",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@qxioyyy 交友不慎啊（已绝交"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1696554664068788225",
+        "conversation_id": "2129944210375868735",
+        "created_at": "2026-12-07T14:30:34.000Z",
+        "display_text_range": [
+          12,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T15:30:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129946674642768319"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1592719222940962817",
+              "start": 0,
+              "username": "mofuwo8964"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129946674642768319",
+        "in_reply_to_user_id": "1592719222940962817",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 35,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129944210375868735",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@mofuwo8964 纳尼这人咋这样"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-16T03:20:40.000Z",
+        "description": "ひとりごと｜愚痴｜名字可以是迷雾｜迷雾之〇〇@data_syuxchu｜分身@batsu_emotion误ban请联系分身解除TT支持再续前缘，不支持有仇和好",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 22,
+                "username": "data_syuxchu"
+              },
+              {
+                "end": 52,
+                "start": 38,
+                "username": "batsu_emotion"
+              }
+            ]
+          }
+        },
+        "id": "1592719222940962817",
+        "is_identity_verified": false,
+        "location": "你的腋下",
+        "most_recent_tweet_id": "2129950593523601771",
+        "name": "腋窝",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1592719222940962817/1790639257",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2129893396647120896/Ll5rysN5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3557,
+          "following_count": 977,
+          "like_count": 5060,
+          "listed_count": 4,
+          "media_count": 280,
+          "tweet_count": 4063
+        },
+        "url": "",
+        "username": "mofuwo8964",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-08-29T16:05:33.000Z",
+        "description": "再幸福一点就好了^^\n别特么惹我。不和陌生人玩游戏别来问了 只和朋友玩",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/qxioyyy51464",
+                "end": 23,
+                "expanded_url": "https://ngl.link/qxioyyy51464",
+                "start": 0,
+                "url": "https://t.co/22g8dA0zXE"
+              }
+            ]
+          }
+        },
+        "id": "1696554664068788225",
+        "is_identity_verified": false,
+        "location": "喜欢我就给我打钱 我喜欢钱",
+        "most_recent_tweet_id": "2129948920310886792",
+        "name": "yuyu",
+        "pinned_tweet_id": "2127323887046418830",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1696554664068788225/1782303164",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2125853108001775616/nsmFyUAN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1449,
+          "following_count": 65,
+          "like_count": 7050,
+          "listed_count": 3,
+          "media_count": 592,
+          "tweet_count": 3537
+        },
+        "url": "https://t.co/22g8dA0zXE",
+        "username": "qxioyyy",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

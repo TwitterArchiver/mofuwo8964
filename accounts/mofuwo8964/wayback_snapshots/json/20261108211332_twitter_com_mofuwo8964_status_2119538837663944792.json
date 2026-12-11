@@ -1,0 +1,231 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1592719222940962817",
+    "conversation_id": "2119538837663944792",
+    "created_at": "2026-11-08T21:13:32.000Z",
+    "display_text_range": [
+      0,
+      69
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-08T22:13:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119538837663944792"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1411503220711559170",
+          "start": 3,
+          "username": "vitdfji"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119538837663944792",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 825
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119069934999465996",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @vitdfji: 男ってブスでも髪伸ばしてちょっとサブカルチャーに詳しくなれば趣味の悪い愛着障害のバカマンコ抱きまくれるの羨ましい"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1592719222940962817",
+        "conversation_id": "2119538837663944792",
+        "created_at": "2026-11-08T21:13:32.000Z",
+        "display_text_range": [
+          0,
+          69
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T22:13:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119538837663944792"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1411503220711559170",
+              "start": 3,
+              "username": "vitdfji"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119538837663944792",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 825
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119069934999465996",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @vitdfji: 男ってブスでも髪伸ばしてちょっとサブカルチャーに詳しくなれば趣味の悪い愛着障害のバカマンコ抱きまくれるの羨ましい"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1411503220711559170",
+        "conversation_id": "2119069934999465996",
+        "created_at": "2026-11-07T14:10:17.000Z",
+        "display_text_range": [
+          0,
+          56
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T15:10:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119069934999465996"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2119069934999465996",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1637,
+          "impression_count": 1543244,
+          "like_count": 17778,
+          "quote_count": 451,
+          "reply_count": 41,
+          "retweet_count": 825
+        },
+        "reply_settings": "everyone",
+        "text": "男ってブスでも髪伸ばしてちょっとサブカルチャーに詳しくなれば趣味の悪い愛着障害のバカマンコ抱きまくれるの羨ましい"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-16T03:20:40.000Z",
+        "description": "ひとりごと｜愚痴｜名字可以是迷雾｜迷雾之〇〇@data_syuxchu｜神秘的裏垢@batsu_emotion",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 22,
+                "username": "data_syuxchu"
+              },
+              {
+                "end": 55,
+                "start": 41,
+                "username": "batsu_emotion"
+              }
+            ]
+          }
+        },
+        "id": "1592719222940962817",
+        "is_identity_verified": false,
+        "location": "你的腋下",
+        "most_recent_tweet_id": "2119538837663944792",
+        "name": "腋窝",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1592719222940962817/1790639257",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117132142358724608/LlgZuaE1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3099,
+          "following_count": 984,
+          "like_count": 4831,
+          "listed_count": 4,
+          "media_count": 274,
+          "tweet_count": 3950
+        },
+        "url": "",
+        "username": "mofuwo8964",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-07-04T01:53:49.000Z",
+        "description": "一般キモオタク女性",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "live.nicovideo.jp/watch/user/117…",
+                "end": 23,
+                "expanded_url": "https://live.nicovideo.jp/watch/user/117396334?ref=lvapp_profile_share_copy",
+                "start": 0,
+                "url": "https://t.co/pS7kFTb14A"
+              }
+            ]
+          }
+        },
+        "id": "1411503220711559170",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119405144060371257",
+        "name": "レペゼン忍術学園",
+        "pinned_tweet_id": "2081537557356245326",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1411503220711559170/1790961305",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090971313926180864/u-knctsP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 590,
+          "following_count": 337,
+          "like_count": 9707,
+          "listed_count": 9,
+          "media_count": 81,
+          "tweet_count": 3783
+        },
+        "url": "https://t.co/pS7kFTb14A",
+        "username": "vitdfji",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

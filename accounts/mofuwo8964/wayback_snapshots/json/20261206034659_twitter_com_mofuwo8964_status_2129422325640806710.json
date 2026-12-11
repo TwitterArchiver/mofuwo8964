@@ -1,0 +1,235 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1592719222940962817",
+    "conversation_id": "2129276292881412098",
+    "created_at": "2026-12-06T03:46:59.000Z",
+    "display_text_range": [
+      17,
+      127
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-06T04:46:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129422325640806710"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1877402179499339780",
+          "start": 0,
+          "username": "zh0998483853317"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129422325640806710",
+    "in_reply_to_user_id": "1877402179499339780",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129321621072859556",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@zh0998483853317 再过几年我也要奔三了，龙精虎壮的年纪过去了，到时候还有谁记得我也曾年轻过？我的鸡吧也像铁棍一样硬过，我也一天撸过六次，我的龟头也粉嫩过，我的青春……我的人生，我的腹肌我的型男人生，我真的在哭，我真的不明白我到底该怎么办了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1592719222940962817",
+        "conversation_id": "2129276292881412098",
+        "created_at": "2026-12-06T03:46:59.000Z",
+        "display_text_range": [
+          17,
+          127
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T04:46:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129422325640806710"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1877402179499339780",
+              "start": 0,
+              "username": "zh0998483853317"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129422325640806710",
+        "in_reply_to_user_id": "1877402179499339780",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129321621072859556",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@zh0998483853317 再过几年我也要奔三了，龙精虎壮的年纪过去了，到时候还有谁记得我也曾年轻过？我的鸡吧也像铁棍一样硬过，我也一天撸过六次，我的龟头也粉嫩过，我的青春……我的人生，我的腹肌我的型男人生，我真的在哭，我真的不明白我到底该怎么办了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1877402179499339780",
+        "conversation_id": "2129276292881412098",
+        "created_at": "2026-12-05T21:06:50.000Z",
+        "display_text_range": [
+          12,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-05T22:06:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129321621072859556"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1592719222940962817",
+              "start": 0,
+              "username": "mofuwo8964"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129321621072859556",
+        "in_reply_to_user_id": "1592719222940962817",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 87,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129276292881412098",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@mofuwo8964 😅我说看看你的"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-16T03:20:40.000Z",
+        "description": "ひとりごと｜愚痴｜名字可以是迷雾｜迷雾之〇〇@data_syuxchu｜分身@batsu_emotion误ban请联系分身解除TT支持再续前缘，不支持有仇和好",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 22,
+                "username": "data_syuxchu"
+              },
+              {
+                "end": 52,
+                "start": 38,
+                "username": "batsu_emotion"
+              }
+            ]
+          }
+        },
+        "id": "1592719222940962817",
+        "is_identity_verified": false,
+        "location": "你的腋下",
+        "most_recent_tweet_id": "2129422325640806710",
+        "name": "腋窝",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1592719222940962817/1790639257",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117132142358724608/LlgZuaE1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3558,
+          "following_count": 978,
+          "like_count": 5048,
+          "listed_count": 4,
+          "media_count": 279,
+          "tweet_count": 4047
+        },
+        "url": "",
+        "username": "mofuwo8964",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-01-09T17:09:35.000Z",
+        "description": "是质朴实在平庸的农村人，也是拒绝任何形式社会化的野人。话虽如此，人类生于社会注定无法脱离他，所以我选择随心所欲",
+        "id": "1877402179499339780",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2129325483229925845",
+        "name": "人生乏味，以苦作舟",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2034745108705456128/rB22Qqim_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1,
+          "following_count": 0,
+          "like_count": 0,
+          "listed_count": 2,
+          "media_count": 21,
+          "tweet_count": 2048
+        },
+        "url": "",
+        "username": "zh0998483853317",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

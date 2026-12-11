@@ -1,0 +1,231 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1592719222940962817",
+    "conversation_id": "2126020158875636015",
+    "created_at": "2026-11-27T10:55:30.000Z",
+    "display_text_range": [
+      14,
+      34
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T11:55:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126268672859877460"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1475741807040335875",
+          "start": 0,
+          "username": "wenyigourou1"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126268672859877460",
+    "in_reply_to_user_id": "1475741807040335875",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126249721056686505",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@wenyigourou1 谢谢你宝宝！但是我还不太会这么精细的🥹🥹"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1592719222940962817",
+        "conversation_id": "2126020158875636015",
+        "created_at": "2026-11-27T10:55:30.000Z",
+        "display_text_range": [
+          14,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T11:55:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126268672859877460"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1475741807040335875",
+              "start": 0,
+              "username": "wenyigourou1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126268672859877460",
+        "in_reply_to_user_id": "1475741807040335875",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126249721056686505",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@wenyigourou1 谢谢你宝宝！但是我还不太会这么精细的🥹🥹"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1475741807040335875",
+        "conversation_id": "2126020158875636015",
+        "created_at": "2026-11-27T09:40:11.000Z",
+        "display_text_range": [
+          12,
+          88
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T10:40:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126249721056686505"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1592719222940962817",
+              "start": 0,
+              "username": "mofuwo8964"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126249721056686505",
+        "in_reply_to_user_id": "1592719222940962817",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 130,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126020158875636015",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@mofuwo8964 你会做小衣服的话 我觉得手工娃衣挺有市场的 你可以自己做了发小红书看看如果笔记爆了应该会有很多女孩子找你做 而且娃衣挺贵的 或者可以接一下外包的美工的活"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-16T03:20:40.000Z",
+        "description": "ひとりごと｜愚痴｜名字可以是迷雾｜迷雾之〇〇@data_syuxchu｜",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 22,
+                "username": "data_syuxchu"
+              }
+            ]
+          }
+        },
+        "id": "1592719222940962817",
+        "is_identity_verified": false,
+        "location": "你的腋下",
+        "most_recent_tweet_id": "2126268672859877460",
+        "name": "腋窝",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1592719222940962817/1790639257",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117132142358724608/LlgZuaE1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3566,
+          "following_count": 983,
+          "like_count": 4998,
+          "listed_count": 3,
+          "media_count": 275,
+          "tweet_count": 4026
+        },
+        "url": "",
+        "username": "mofuwo8964",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-12-28T08:14:18.000Z",
+        "description": "我觉得恨 却离不开 不接推广 只有一个推特 🚪200块 /你觉得有意思的礼物  /长期救助需要帮助的群体/我没有任何福利也不爱聊天  需要聊天可以主动找我也会聊但请勿绑架我聊天  品牌需要PR推广可以找我",
+        "id": "1475741807040335875",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126249721056686505",
+        "name": "行为掩饰了思维",
+        "pinned_tweet_id": "2112829097273659662",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1475741807040335875/1738168875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1475741983528263681/TM0J0LQT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 77266,
+          "following_count": 88,
+          "like_count": 1138,
+          "listed_count": 210,
+          "media_count": 2001,
+          "tweet_count": 8310
+        },
+        "url": "",
+        "username": "wenyigourou1",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

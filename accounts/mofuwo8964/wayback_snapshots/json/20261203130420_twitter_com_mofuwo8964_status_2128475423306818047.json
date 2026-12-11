@@ -1,0 +1,249 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1592719222940962817",
+    "conversation_id": "2128475423306818047",
+    "created_at": "2026-12-03T13:04:20.000Z",
+    "display_text_range": [
+      0,
+      136
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-03T14:04:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2128475423306818047"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/cyclooooooo/st…",
+          "end": 160,
+          "expanded_url": "https://twitter.com/cyclooooooo/status/2128417834464170206",
+          "start": 137,
+          "url": "https://t.co/jdLanEpBwm"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128475423306818047",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128417834464170206",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "原po也没有引导别人yp啊= =\n反而是她在评论区下面说女的像飞机杯一样只会被男的在乎紧不紧。。？不管是肉体还是精神两方只要在安全的情况下都爽了为什么要假定一方被“使用”了，二十多的人了真把自己当小女孩？看了这些就去约炮？美化殉情杀人自杀吸毒的东西太多了，那人类日子别过了 https://t.co/jdLanEpBwm"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1592719222940962817",
+        "conversation_id": "2128475423306818047",
+        "created_at": "2026-12-03T13:04:20.000Z",
+        "display_text_range": [
+          0,
+          136
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T14:04:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128475423306818047"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/cyclooooooo/st…",
+              "end": 160,
+              "expanded_url": "https://twitter.com/cyclooooooo/status/2128417834464170206",
+              "start": 137,
+              "url": "https://t.co/jdLanEpBwm"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128475423306818047",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128417834464170206",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "原po也没有引导别人yp啊= =\n反而是她在评论区下面说女的像飞机杯一样只会被男的在乎紧不紧。。？不管是肉体还是精神两方只要在安全的情况下都爽了为什么要假定一方被“使用”了，二十多的人了真把自己当小女孩？看了这些就去约炮？美化殉情杀人自杀吸毒的东西太多了，那人类日子别过了 https://t.co/jdLanEpBwm"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2100803319404896256",
+        "conversation_id": "2128417834464170206",
+        "created_at": "2026-12-03T09:15:30.000Z",
+        "display_text_range": [
+          0,
+          39
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T10:15:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128417834464170206"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/oi0_ooi/status…",
+              "end": 63,
+              "expanded_url": "https://twitter.com/oi0_ooi/status/2128410581942272386",
+              "start": 40,
+              "url": "https://t.co/xIoT8m02Ps"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128417834464170206",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4244,
+          "like_count": 96,
+          "quote_count": 3,
+          "reply_count": 5,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128410581942272386",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我不约炮但是我真的尊重别人的约炮自由…莫名其妙说别人是✈️杯能不能别太厌女了… https://t.co/xIoT8m02Ps"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-16T03:20:40.000Z",
+        "description": "ひとりごと｜愚痴｜名字可以是迷雾｜迷雾之〇〇@data_syuxchu｜分身@batsu_emotion误ban请联系分身解除TT支持再续前缘，不支持有仇和好",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 22,
+                "username": "data_syuxchu"
+              },
+              {
+                "end": 52,
+                "start": 38,
+                "username": "batsu_emotion"
+              }
+            ]
+          }
+        },
+        "id": "1592719222940962817",
+        "is_identity_verified": false,
+        "location": "你的腋下",
+        "most_recent_tweet_id": "2128475423306818047",
+        "name": "腋窝",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1592719222940962817/1790639257",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117132142358724608/LlgZuaE1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3564,
+          "following_count": 980,
+          "like_count": 5027,
+          "listed_count": 4,
+          "media_count": 275,
+          "tweet_count": 4034
+        },
+        "url": "",
+        "username": "mofuwo8964",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-18T04:26:09.000Z",
+        "description": "来主页想私信我应该能看到这里，不爱回无意义私信，不想认识不感兴趣，正常礼貌提问会回复，骚扰拉黑。只是记录健身和生活，不发色情内容，只关注我想关注的人。提问箱⬇️",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/cyclo86441",
+                "end": 23,
+                "expanded_url": "https://ngl.link/cyclo86441",
+                "start": 0,
+                "url": "https://t.co/ac4bEdd2Yz"
+              }
+            ]
+          }
+        },
+        "id": "2100803319404896256",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128473413807194138",
+        "name": "花开富贵",
+        "pinned_tweet_id": "2112201467121881114",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2100803319404896256/1790963424",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106078997431910400/CFRkheTJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1797,
+          "following_count": 171,
+          "like_count": 5295,
+          "listed_count": 5,
+          "media_count": 256,
+          "tweet_count": 2960
+        },
+        "url": "https://t.co/ac4bEdd2Yz",
+        "username": "CycloOoOoOo",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
