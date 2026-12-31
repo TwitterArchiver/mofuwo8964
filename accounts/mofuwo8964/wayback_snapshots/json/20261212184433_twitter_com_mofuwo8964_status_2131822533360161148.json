@@ -1,0 +1,230 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1592719222940962817",
+    "conversation_id": "2131822533360161148",
+    "created_at": "2026-12-12T18:44:33.000Z",
+    "display_text_range": [
+      0,
+      123
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-12T19:44:33.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131822533360161148"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1914113767245565952",
+          "start": 3,
+          "username": "tetsu__0819"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131822533360161148",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 6
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131481164007551453",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @tetsu__0819: 谢谢，我讨厌ano，喜欢大森靖子，这两个人看似同类型同风格，在我心里是完全不一样的，有眼睛的人都看得出来谁是人云亦云跟风造势的谁是有个人风格的，我喜欢真实的人，讨厌仗着自己厉害起来了就装可怜引导别人去欺负别人的人"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1592719222940962817",
+        "conversation_id": "2131822533360161148",
+        "created_at": "2026-12-12T18:44:33.000Z",
+        "display_text_range": [
+          0,
+          123
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-12T19:44:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131822533360161148"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1914113767245565952",
+              "start": 3,
+              "username": "tetsu__0819"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131822533360161148",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 6
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131481164007551453",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @tetsu__0819: 谢谢，我讨厌ano，喜欢大森靖子，这两个人看似同类型同风格，在我心里是完全不一样的，有眼睛的人都看得出来谁是人云亦云跟风造势的谁是有个人风格的，我喜欢真实的人，讨厌仗着自己厉害起来了就装可怜引导别人去欺负别人的人"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1914113767245565952",
+        "conversation_id": "2131481164007551453",
+        "created_at": "2026-12-11T20:08:05.000Z",
+        "display_text_range": [
+          0,
+          106
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T21:08:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131481164007551453"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2131481164007551453",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 1424,
+          "like_count": 33,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 6
+        },
+        "reply_settings": "everyone",
+        "text": "谢谢，我讨厌ano，喜欢大森靖子，这两个人看似同类型同风格，在我心里是完全不一样的，有眼睛的人都看得出来谁是人云亦云跟风造势的谁是有个人风格的，我喜欢真实的人，讨厌仗着自己厉害起来了就装可怜引导别人去欺负别人的人"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-16T03:20:40.000Z",
+        "description": "ひとりごと｜愚痴｜名字可以是迷雾｜迷雾之〇〇@data_syuxchu｜分身@batsu_emotion误ban请联系分身解除TT支持再续前缘，不支持有仇和好",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 22,
+                "username": "data_syuxchu"
+              },
+              {
+                "end": 52,
+                "start": 38,
+                "username": "batsu_emotion"
+              }
+            ]
+          }
+        },
+        "id": "1592719222940962817",
+        "is_identity_verified": false,
+        "location": "你的腋下",
+        "most_recent_tweet_id": "2131822549466243274",
+        "name": "腋窝",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1592719222940962817/1790639257",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2129893396647120896/Ll5rysN5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3553,
+          "following_count": 978,
+          "like_count": 5083,
+          "listed_count": 4,
+          "media_count": 283,
+          "tweet_count": 4102
+        },
+        "url": "",
+        "username": "mofuwo8964",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-04-21T00:27:56.000Z",
+        "description": "季節はずれだ \n親友@Rinmoon0705",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 22,
+                "start": 10,
+                "username": "Rinmoon0705"
+              }
+            ]
+          }
+        },
+        "id": "1914113767245565952",
+        "is_identity_verified": false,
+        "location": "🛏️",
+        "most_recent_tweet_id": "2131818658615988694",
+        "name": "tetsu",
+        "pinned_tweet_id": "2112342243323621839",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1914113767245565952/1748351407",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1919131525746130944/vfNP3zut_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 149,
+          "following_count": 614,
+          "like_count": 4800,
+          "listed_count": 1,
+          "media_count": 176,
+          "tweet_count": 2066
+        },
+        "url": "",
+        "username": "tetsu__0819",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

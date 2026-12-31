@@ -1,0 +1,260 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1592719222940962817",
+    "conversation_id": "2135009344064491975",
+    "created_at": "2026-12-21T13:47:48.000Z",
+    "display_text_range": [
+      0,
+      69
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-21T14:47:48.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2135009344064491975"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1244543552652054528",
+          "start": 3,
+          "username": "Fisssh712"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2135009344064491975",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 17
+    },
+    "referenced_tweets": [
+      {
+        "id": "2134957030654009584",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Fisssh712: 盘点那些中推每半年都会发生至少一次的战役：\n1.三好女大战门槛妹\n2.健全b大战精神病\n3.小顺顺大战mtf"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1592719222940962817",
+        "conversation_id": "2135009344064491975",
+        "created_at": "2026-12-21T13:47:48.000Z",
+        "display_text_range": [
+          0,
+          69
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-21T14:47:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2135009344064491975"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1244543552652054528",
+              "start": 3,
+              "username": "Fisssh712"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2135009344064491975",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 17
+        },
+        "referenced_tweets": [
+          {
+            "id": "2134957030654009584",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Fisssh712: 盘点那些中推每半年都会发生至少一次的战役：\n1.三好女大战门槛妹\n2.健全b大战精神病\n3.小顺顺大战mtf"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1244543552652054528",
+        "conversation_id": "2134957030654009584",
+        "created_at": "2026-12-21T10:19:56.000Z",
+        "display_text_range": [
+          0,
+          54
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-21T11:19:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2134957030654009584"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/spuxk/status/2…",
+              "end": 78,
+              "expanded_url": "https://twitter.com/spuxk/status/2134702492370026772",
+              "start": 55,
+              "url": "https://t.co/AVaFbCOS4s"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2134957030654009584",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 4727,
+          "like_count": 151,
+          "quote_count": 7,
+          "reply_count": 0,
+          "retweet_count": 17
+        },
+        "referenced_tweets": [
+          {
+            "id": "2134702492370026772",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "盘点那些中推每半年都会发生至少一次的战役：\n1.三好女大战门槛妹\n2.健全b大战精神病\n3.小顺顺大战mtf https://t.co/AVaFbCOS4s"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-16T03:20:40.000Z",
+        "description": "ひとりごと｜愚痴｜名字可以是迷雾｜迷雾之〇〇@data_syuxchu｜分身@batsu_emotion误ban请联系分身解除TT支持再续前缘，不支持有仇和好",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 22,
+                "username": "data_syuxchu"
+              },
+              {
+                "end": 52,
+                "start": 38,
+                "username": "batsu_emotion"
+              }
+            ]
+          }
+        },
+        "id": "1592719222940962817",
+        "is_identity_verified": false,
+        "location": "你的腋下",
+        "most_recent_tweet_id": "2135009344064491975",
+        "name": "腋窝",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1592719222940962817/1790639257",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2129893396647120896/Ll5rysN5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3543,
+          "following_count": 983,
+          "like_count": 5198,
+          "listed_count": 4,
+          "media_count": 286,
+          "tweet_count": 4150
+        },
+        "url": "",
+        "username": "mofuwo8964",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-03-30T08:34:48.000Z",
+        "description": "🌱🍀🍃🌵💚\n｜画@woyaosleep444💚｜好读友@Rfy1017💚｜好朋友@Acmduemsks💚｜备用@flyonfloor💚",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 22,
+                "start": 8,
+                "username": "woyaosleep444"
+              },
+              {
+                "end": 35,
+                "start": 27,
+                "username": "Rfy1017"
+              },
+              {
+                "end": 51,
+                "start": 40,
+                "username": "Acmduemsks"
+              },
+              {
+                "end": 66,
+                "start": 55,
+                "username": "flyonfloor"
+              }
+            ]
+          }
+        },
+        "id": "1244543552652054528",
+        "is_identity_verified": false,
+        "location": "Silent Hill",
+        "most_recent_tweet_id": "2134994429333438531",
+        "name": "冰冷電子魚",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1244543552652054528/1778293640",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2066084271341842432/5hKNs9Kr_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5555,
+          "following_count": 565,
+          "like_count": 15755,
+          "listed_count": 11,
+          "media_count": 978,
+          "tweet_count": 14898
+        },
+        "url": "",
+        "username": "Fisssh712",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

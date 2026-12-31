@@ -1,0 +1,251 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1592719222940962817",
+    "conversation_id": "2132441656498819425",
+    "created_at": "2026-12-14T21:13:16.000Z",
+    "display_text_range": [
+      15,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-14T22:13:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132584733783781579"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1885180248838594563",
+          "start": 0,
+          "username": "piggyningning"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132584733783781579",
+    "in_reply_to_user_id": "1885180248838594563",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132441656498819425",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@piggyningning 萌呀"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2132441649737535488",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZf0YdzakAARW6b.jpg",
+        "width": 1599
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1592719222940962817",
+        "conversation_id": "2132441656498819425",
+        "created_at": "2026-12-14T21:13:16.000Z",
+        "display_text_range": [
+          15,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-14T22:13:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132584733783781579"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1885180248838594563",
+              "start": 0,
+              "username": "piggyningning"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132584733783781579",
+        "in_reply_to_user_id": "1885180248838594563",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132441656498819425",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@piggyningning 萌呀"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2132441649737535488"
+          ]
+        },
+        "author_id": "1885180248838594563",
+        "conversation_id": "2132441656498819425",
+        "created_at": "2026-12-14T11:44:44.000Z",
+        "display_text_range": [
+          0,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-14T12:44:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132441656498819425"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/1Wu6MdBJex",
+              "end": 55,
+              "expanded_url": "https://x.com/piggyningning/status/2132441656498819425/photo/1",
+              "media_key": "3_2132441649737535488",
+              "start": 32,
+              "url": "https://t.co/1Wu6MdBJex"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132441656498819425",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2132441649737535488"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 765,
+          "like_count": 31,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "最近跟道上兄弟弄了点金条\n推油们有路子帮我当出去不\n🚬 🚬 🚬 https://t.co/1Wu6MdBJex"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-16T03:20:40.000Z",
+        "description": "ひとりごと｜愚痴｜名字可以是迷雾｜迷雾之〇〇@data_syuxchu｜分身@batsu_emotion误ban请联系分身解除TT支持再续前缘，不支持有仇和好",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 22,
+                "username": "data_syuxchu"
+              },
+              {
+                "end": 52,
+                "start": 38,
+                "username": "batsu_emotion"
+              }
+            ]
+          }
+        },
+        "id": "1592719222940962817",
+        "is_identity_verified": false,
+        "location": "你的腋下",
+        "most_recent_tweet_id": "2132584733783781579",
+        "name": "腋窝",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1592719222940962817/1790639257",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2129893396647120896/Ll5rysN5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3555,
+          "following_count": 979,
+          "like_count": 5100,
+          "listed_count": 4,
+          "media_count": 283,
+          "tweet_count": 4108
+        },
+        "url": "",
+        "username": "mofuwo8964",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-01-31T04:16:32.000Z",
+        "description": "🏳️‍🌈無性戀｜雌雄混血的厭光性生物｜無差別封鎖所有迷惑言論",
+        "id": "1885180248838594563",
+        "is_identity_verified": false,
+        "location": "Shibuya-ku, Tokyo",
+        "most_recent_tweet_id": "2132543745472245777",
+        "name": "Kurage🪼",
+        "pinned_tweet_id": "2131064199036256532",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1885180248838594563/1790349656",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2075221401041289216/WwiaixUf_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1184,
+          "following_count": 223,
+          "like_count": 1666,
+          "listed_count": 1,
+          "media_count": 79,
+          "tweet_count": 1162
+        },
+        "url": "",
+        "username": "piggyningning",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

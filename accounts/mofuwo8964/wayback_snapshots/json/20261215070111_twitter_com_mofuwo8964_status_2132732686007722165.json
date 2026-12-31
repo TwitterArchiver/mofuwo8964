@@ -1,0 +1,237 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1592719222940962817",
+    "conversation_id": "2132468757272592488",
+    "created_at": "2026-12-15T07:01:11.000Z",
+    "display_text_range": [
+      9,
+      11
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-15T08:01:11.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132732686007722165"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "802105757760045057",
+          "start": 0,
+          "username": "andox60"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132732686007722165",
+    "in_reply_to_user_id": "802105757760045057",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132474654359273820",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@andox60 嘿嘿"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1592719222940962817",
+        "conversation_id": "2132468757272592488",
+        "created_at": "2026-12-15T07:01:11.000Z",
+        "display_text_range": [
+          9,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-15T08:01:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132732686007722165"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "802105757760045057",
+              "start": 0,
+              "username": "andox60"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132732686007722165",
+        "in_reply_to_user_id": "802105757760045057",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132474654359273820",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@andox60 嘿嘿"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "802105757760045057",
+        "conversation_id": "2132468757272592488",
+        "created_at": "2026-12-14T13:55:51.000Z",
+        "display_text_range": [
+          12,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-14T14:55:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132474654359273820"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1592719222940962817",
+              "start": 0,
+              "username": "mofuwo8964"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132474654359273820",
+        "in_reply_to_user_id": "1592719222940962817",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 28,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132468757272592488",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@mofuwo8964 非常可愛的頭髮"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-16T03:20:40.000Z",
+        "description": "ひとりごと｜愚痴｜名字可以是迷雾｜迷雾之〇〇@data_syuxchu｜分身@batsu_emotion误ban请联系分身解除TT支持再续前缘，不支持有仇和好",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 22,
+                "username": "data_syuxchu"
+              },
+              {
+                "end": 52,
+                "start": 38,
+                "username": "batsu_emotion"
+              }
+            ]
+          }
+        },
+        "id": "1592719222940962817",
+        "is_identity_verified": false,
+        "location": "你的腋下",
+        "most_recent_tweet_id": "2132732686007722165",
+        "name": "腋窝",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1592719222940962817/1790639257",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2129893396647120896/Ll5rysN5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3554,
+          "following_count": 978,
+          "like_count": 5110,
+          "listed_count": 4,
+          "media_count": 284,
+          "tweet_count": 4112
+        },
+        "url": "",
+        "username": "mofuwo8964",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-11-25T11:04:49.000Z",
+        "description": "カメラ？マン？",
+        "id": "802105757760045057",
+        "is_identity_verified": false,
+        "location": "奈良県",
+        "most_recent_tweet_id": "2132699315701502346",
+        "name": "シンイチ",
+        "pinned_tweet_id": "2122678887767478613",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/802105757760045057/1726586537",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101813707768750080/V2i9wSYM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 253,
+          "following_count": 1107,
+          "like_count": 67893,
+          "listed_count": 12,
+          "media_count": 2693,
+          "tweet_count": 38525
+        },
+        "url": "",
+        "username": "andox60",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

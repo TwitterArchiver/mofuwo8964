@@ -1,0 +1,240 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1592719222940962817",
+    "conversation_id": "2131772808514633946",
+    "created_at": "2026-12-12T15:26:58.000Z",
+    "display_text_range": [
+      0,
+      66
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-12T16:26:58.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131772808514633946"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1741063508102627328",
+          "start": 3,
+          "username": "y_y0668"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131772808514633946",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131718022830444773",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @y_y0668: 我：好想和互关加v私联\n也是我：唉感觉距离产生美能看到别人说些自己喜欢的话已经很好了再靠近会不会没有距离感"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1592719222940962817",
+        "conversation_id": "2131772808514633946",
+        "created_at": "2026-12-12T15:26:58.000Z",
+        "display_text_range": [
+          0,
+          66
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-12T16:26:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131772808514633946"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1741063508102627328",
+              "start": 3,
+              "username": "y_y0668"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131772808514633946",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131718022830444773",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @y_y0668: 我：好想和互关加v私联\n也是我：唉感觉距离产生美能看到别人说些自己喜欢的话已经很好了再靠近会不会没有距离感"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1741063508102627328",
+        "conversation_id": "2131718022830444773",
+        "created_at": "2026-12-12T11:49:16.000Z",
+        "display_text_range": [
+          0,
+          53
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-12T12:49:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131718022830444773"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2131718022830444773",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 671,
+          "like_count": 30,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "我：好想和互关加v私联\n也是我：唉感觉距离产生美能看到别人说些自己喜欢的话已经很好了再靠近会不会没有距离感"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-16T03:20:40.000Z",
+        "description": "ひとりごと｜愚痴｜名字可以是迷雾｜迷雾之〇〇@data_syuxchu｜分身@batsu_emotion误ban请联系分身解除TT支持再续前缘，不支持有仇和好",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 22,
+                "username": "data_syuxchu"
+              },
+              {
+                "end": 52,
+                "start": 38,
+                "username": "batsu_emotion"
+              }
+            ]
+          }
+        },
+        "id": "1592719222940962817",
+        "is_identity_verified": false,
+        "location": "你的腋下",
+        "most_recent_tweet_id": "2131772808514633946",
+        "name": "腋窝",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1592719222940962817/1790639257",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2129893396647120896/Ll5rysN5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3552,
+          "following_count": 977,
+          "like_count": 5082,
+          "listed_count": 4,
+          "media_count": 283,
+          "tweet_count": 4100
+        },
+        "url": "",
+        "username": "mofuwo8964",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-12-30T11:47:58.000Z",
+        "description": "爱所有爱我的人\n不参与任何纷争专心经营性别模糊泛性恋小食和安匪施虐狂老公与他们的绿帽奴右翼加速主义贱狗牲活\n会用@Eric52802090721说一些牲活，，\n和@dngyng169770781 一起生活\n用铁链子拴着@mnwlkrclone",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 72,
+                "start": 56,
+                "username": "Eric52802090721"
+              },
+              {
+                "end": 97,
+                "start": 81,
+                "username": "dngyng169770781"
+              },
+              {
+                "end": 121,
+                "start": 109,
+                "username": "mnwlkrclone"
+              }
+            ]
+          }
+        },
+        "id": "1741063508102627328",
+        "is_identity_verified": false,
+        "location": "South Park",
+        "most_recent_tweet_id": "2131741343915692529",
+        "name": "易子而食",
+        "pinned_tweet_id": "2036628825292091673",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1741063508102627328/1793028923",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114742644442017792/Cp2s_trc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1779,
+          "following_count": 607,
+          "like_count": 16261,
+          "listed_count": 1,
+          "media_count": 419,
+          "tweet_count": 7635
+        },
+        "url": "",
+        "username": "y_y0668",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,221 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1592719222940962817",
+    "conversation_id": "2134995087189070119",
+    "created_at": "2026-12-21T12:51:09.000Z",
+    "display_text_range": [
+      0,
+      44
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-21T13:51:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2134995087189070119"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/byakuya_txt/st…",
+          "end": 68,
+          "expanded_url": "https://twitter.com/byakuya_txt/status/2134797362744975740",
+          "start": 45,
+          "url": "https://t.co/gRUzI6ERPG"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2134995087189070119",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2134797362744975740",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我拿着这个推文找gpt，告诉它我的姓氏让它找比较像的日文姓氏，于是gpt把我的名给我了😳 https://t.co/gRUzI6ERPG"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1592719222940962817",
+        "conversation_id": "2134995087189070119",
+        "created_at": "2026-12-21T12:51:09.000Z",
+        "display_text_range": [
+          0,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-21T13:51:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2134995087189070119"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/byakuya_txt/st…",
+              "end": 68,
+              "expanded_url": "https://twitter.com/byakuya_txt/status/2134797362744975740",
+              "start": 45,
+              "url": "https://t.co/gRUzI6ERPG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2134995087189070119",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2134797362744975740",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我拿着这个推文找gpt，告诉它我的姓氏让它找比较像的日文姓氏，于是gpt把我的名给我了😳 https://t.co/gRUzI6ERPG"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2066370788241145856",
+        "conversation_id": "2134797362744975740",
+        "created_at": "2026-12-20T23:45:28.000Z",
+        "display_text_range": [
+          0,
+          126
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-21T00:45:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2134797362744975740"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2134797362744975740",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1110,
+          "impression_count": 701823,
+          "like_count": 3852,
+          "quote_count": 81,
+          "reply_count": 47,
+          "retweet_count": 280
+        },
+        "reply_settings": "everyone",
+        "text": "中国の苗字ティア表(日本と比較)\nS：張、王、李　など　(佐藤、鈴木、高橋)\nA：劉、陳、楊　など　(吉田、山田、佐々木)\nB：黄、趙、呉　など　(森、山崎、藤田)\nC：孔、白、邵　など　(村上、宮崎、小川)\nD：諸葛、宇文　など　(鷲尾、久我、榊原)"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-16T03:20:40.000Z",
+        "description": "ひとりごと｜愚痴｜名字可以是迷雾｜迷雾之〇〇@data_syuxchu｜分身@batsu_emotion误ban请联系分身解除TT支持再续前缘，不支持有仇和好",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 22,
+                "username": "data_syuxchu"
+              },
+              {
+                "end": 52,
+                "start": 38,
+                "username": "batsu_emotion"
+              }
+            ]
+          }
+        },
+        "id": "1592719222940962817",
+        "is_identity_verified": false,
+        "location": "你的腋下",
+        "most_recent_tweet_id": "2134995087189070119",
+        "name": "腋窝",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1592719222940962817/1790639257",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2129893396647120896/Ll5rysN5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3545,
+          "following_count": 984,
+          "like_count": 5194,
+          "listed_count": 4,
+          "media_count": 286,
+          "tweet_count": 4146
+        },
+        "url": "",
+        "username": "mofuwo8964",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-15T04:08:17.000Z",
+        "description": "ただのテキストファイル",
+        "id": "2066370788241145856",
+        "is_identity_verified": false,
+        "location": "ERROR: Unexpected end of file.",
+        "most_recent_tweet_id": "2134949113913602420",
+        "name": "びゃくや.txt",
+        "pinned_tweet_id": "2128510478305611912",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2066370788241145856/1797616158",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101924044312616960/xplhNJ4o_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1250,
+          "following_count": 745,
+          "like_count": 4841,
+          "listed_count": 1,
+          "media_count": 15,
+          "tweet_count": 531
+        },
+        "url": "",
+        "username": "Byakuya_txt",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

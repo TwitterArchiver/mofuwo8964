@@ -1,0 +1,237 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1592719222940962817",
+    "conversation_id": "2133003370973876417",
+    "created_at": "2026-12-16T02:30:36.000Z",
+    "display_text_range": [
+      13,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-16T03:30:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2133026980392276043"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2103453819111927808",
+          "start": 0,
+          "username": "TORI_031001"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2133026980392276043",
+    "in_reply_to_user_id": "2103453819111927808",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2133019047335997919",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@TORI_031001 已喝"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1592719222940962817",
+        "conversation_id": "2133003370973876417",
+        "created_at": "2026-12-16T02:30:36.000Z",
+        "display_text_range": [
+          13,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-16T03:30:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133026980392276043"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2103453819111927808",
+              "start": 0,
+              "username": "TORI_031001"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133026980392276043",
+        "in_reply_to_user_id": "2103453819111927808",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133019047335997919",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@TORI_031001 已喝"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2103453819111927808",
+        "conversation_id": "2133003370973876417",
+        "created_at": "2026-12-16T01:59:05.000Z",
+        "display_text_range": [
+          12,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-16T02:59:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133019047335997919"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1592719222940962817",
+              "start": 0,
+              "username": "mofuwo8964"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133019047335997919",
+        "in_reply_to_user_id": "1592719222940962817",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 14,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133003370973876417",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@mofuwo8964 霸王茶姬"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-16T03:20:40.000Z",
+        "description": "ひとりごと｜愚痴｜名字可以是迷雾｜迷雾之〇〇@data_syuxchu｜分身@batsu_emotion误ban请联系分身解除TT支持再续前缘，不支持有仇和好",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 22,
+                "username": "data_syuxchu"
+              },
+              {
+                "end": 52,
+                "start": 38,
+                "username": "batsu_emotion"
+              }
+            ]
+          }
+        },
+        "id": "1592719222940962817",
+        "is_identity_verified": false,
+        "location": "你的腋下",
+        "most_recent_tweet_id": "2133026980392276043",
+        "name": "腋窝",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1592719222940962817/1790639257",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2129893396647120896/Ll5rysN5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3552,
+          "following_count": 984,
+          "like_count": 5140,
+          "listed_count": 4,
+          "media_count": 282,
+          "tweet_count": 4124
+        },
+        "url": "",
+        "username": "mofuwo8964",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-25T11:58:37.000Z",
+        "description": "東アジア躁革命委員會：解構愛與革命，重塑家與自由。一切令你傷痛的不允的自由這一刻會得到實現。",
+        "id": "2103453819111927808",
+        "is_identity_verified": false,
+        "location": "東京二相革命支部",
+        "most_recent_tweet_id": "2133025492546826545",
+        "name": "TORI酉鳥",
+        "pinned_tweet_id": "2119778096031351049",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2103453819111927808/1797238198",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120419128121098240/MHXpvlUg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 302,
+          "following_count": 213,
+          "like_count": 4491,
+          "listed_count": 0,
+          "media_count": 78,
+          "tweet_count": 623
+        },
+        "url": "",
+        "username": "TORI_031001",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

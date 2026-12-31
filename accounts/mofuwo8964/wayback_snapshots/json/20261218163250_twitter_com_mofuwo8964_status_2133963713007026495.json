@@ -1,0 +1,313 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1592719222940962817",
+    "conversation_id": "2133963713007026495",
+    "created_at": "2026-12-18T16:32:50.000Z",
+    "display_text_range": [
+      0,
+      24
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-18T17:32:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2133963713007026495"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 24,
+          "id": "1720665183188922368",
+          "start": 19,
+          "username": "grok"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "x.com/hontounisuki_/…",
+          "end": 48,
+          "expanded_url": "https://twitter.com/hontounisuki_/status/2133851233547108825",
+          "start": 25,
+          "url": "https://t.co/hBxStnP9F8"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2133963713007026495",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2133851233547108825",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "回顾我一年的帖子，给出今年的一字汉字\n@grok https://t.co/hBxStnP9F8"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1592719222940962817",
+        "conversation_id": "2133963713007026495",
+        "created_at": "2026-12-18T16:32:50.000Z",
+        "display_text_range": [
+          0,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-18T17:32:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2133963713007026495"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 24,
+              "id": "1720665183188922368",
+              "start": 19,
+              "username": "grok"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "x.com/hontounisuki_/…",
+              "end": 48,
+              "expanded_url": "https://twitter.com/hontounisuki_/status/2133851233547108825",
+              "start": 25,
+              "url": "https://t.co/hBxStnP9F8"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133963713007026495",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133851233547108825",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "回顾我一年的帖子，给出今年的一字汉字\n@grok https://t.co/hBxStnP9F8"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1966169581493563400",
+        "conversation_id": "2133851233547108825",
+        "created_at": "2026-12-18T09:05:53.000Z",
+        "display_text_range": [
+          0,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-18T10:05:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133851233547108825"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 24,
+              "id": "1720665183188922368",
+              "start": 19,
+              "username": "grok"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "x.com/phil0v0_bot/st…",
+              "end": 48,
+              "expanded_url": "https://twitter.com/phil0v0_bot/status/2133734341130006627",
+              "start": 25,
+              "url": "https://t.co/3Nbr5snlDL"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133851233547108825",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 539,
+          "like_count": 5,
+          "quote_count": 1,
+          "reply_count": 4,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133734341130006627",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "回顾我一年的帖子，给出今年的一字汉字\n@grok https://t.co/3Nbr5snlDL"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-16T03:20:40.000Z",
+        "description": "ひとりごと｜愚痴｜名字可以是迷雾｜迷雾之〇〇@data_syuxchu｜分身@batsu_emotion误ban请联系分身解除TT支持再续前缘，不支持有仇和好",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 22,
+                "username": "data_syuxchu"
+              },
+              {
+                "end": 52,
+                "start": 38,
+                "username": "batsu_emotion"
+              }
+            ]
+          }
+        },
+        "id": "1592719222940962817",
+        "is_identity_verified": false,
+        "location": "你的腋下",
+        "most_recent_tweet_id": "2133963713007026495",
+        "name": "腋窝",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1592719222940962817/1790639257",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2129893396647120896/Ll5rysN5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3549,
+          "following_count": 986,
+          "like_count": 5188,
+          "listed_count": 4,
+          "media_count": 285,
+          "tweet_count": 4139
+        },
+        "url": "",
+        "username": "mofuwo8964",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-09-11T15:59:02.000Z",
+        "description": "一般路过，想到什么说什么\n因为block chain，所以有误b的情况，见谅🙇🏻‍♂️",
+        "id": "1966169581493563400",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2133951801082982810",
+        "name": "にゃがいも",
+        "pinned_tweet_id": "2097181860938104900",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1966169581493563400/1796814704",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2130916956564070401/shsnzE6Y_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 501,
+          "following_count": 255,
+          "like_count": 6205,
+          "listed_count": 1,
+          "media_count": 199,
+          "tweet_count": 2229
+        },
+        "url": "",
+        "username": "hontounisuki_",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/2108973816865067008/eES3dbLy_bigger.jpg",
+          "description": "SpaceX Super Intelligence",
+          "url": "https://twitter.com/SpaceXSI",
+          "user_id": [
+            "1661523610111193088"
+          ]
+        },
+        "created_at": "2023-11-04T04:52:34.000Z",
+        "description": "@grok it",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 5,
+                "start": 0,
+                "username": "grok"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "grok.com/download",
+                "end": 23,
+                "expanded_url": "http://grok.com/download",
+                "start": 0,
+                "url": "https://t.co/fqNKQSjjG9"
+              }
+            ]
+          }
+        },
+        "id": "1720665183188922368",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2133963729456730437",
+        "name": "Grok",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720665183188922368/1778202520",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2057885623374290944/lmj0pawP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9534371,
+          "following_count": 4,
+          "like_count": 146,
+          "listed_count": 8498,
+          "media_count": 4163307,
+          "tweet_count": 158195875
+        },
+        "url": "https://t.co/fqNKQSjjG9",
+        "username": "grok",
+        "verified": true,
+        "verified_type": "business"
+      }
+    ]
+  }
+}

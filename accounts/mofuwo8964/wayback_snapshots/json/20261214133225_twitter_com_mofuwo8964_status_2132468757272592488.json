@@ -1,0 +1,175 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2132468748330434562"
+      ]
+    },
+    "author_id": "1592719222940962817",
+    "conversation_id": "2132468757272592488",
+    "created_at": "2026-12-14T13:32:25.000Z",
+    "display_text_range": [
+      0,
+      62
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-14T14:32:25.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2132468757272592488"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/xUowzViGGn",
+          "end": 86,
+          "expanded_url": "https://x.com/mofuwo8964/status/2132468757272592488/photo/1",
+          "media_key": "3_2132468748330434562",
+          "start": 63,
+          "url": "https://t.co/xUowzViGGn"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132468757272592488",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2132468748330434562"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 1,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "咪小妹十六岁就拥有40的大宽肩了😁当时我挺瘦的体重应该就一百出头但是我的骨架很大导致我穿衣服就像一辆大运一样创过去了：，哦哦 https://t.co/xUowzViGGn"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 865,
+        "media_key": "3_2132468748330434562",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZgNBz7bgAId7GS.jpg",
+        "width": 914
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2132468748330434562"
+          ]
+        },
+        "author_id": "1592719222940962817",
+        "conversation_id": "2132468757272592488",
+        "created_at": "2026-12-14T13:32:25.000Z",
+        "display_text_range": [
+          0,
+          62
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-14T14:32:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132468757272592488"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/xUowzViGGn",
+              "end": 86,
+              "expanded_url": "https://x.com/mofuwo8964/status/2132468757272592488/photo/1",
+              "media_key": "3_2132468748330434562",
+              "start": 63,
+              "url": "https://t.co/xUowzViGGn"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132468757272592488",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2132468748330434562"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "咪小妹十六岁就拥有40的大宽肩了😁当时我挺瘦的体重应该就一百出头但是我的骨架很大导致我穿衣服就像一辆大运一样创过去了：，哦哦 https://t.co/xUowzViGGn"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-16T03:20:40.000Z",
+        "description": "ひとりごと｜愚痴｜名字可以是迷雾｜迷雾之〇〇@data_syuxchu｜分身@batsu_emotion误ban请联系分身解除TT支持再续前缘，不支持有仇和好",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 22,
+                "username": "data_syuxchu"
+              },
+              {
+                "end": 52,
+                "start": 38,
+                "username": "batsu_emotion"
+              }
+            ]
+          }
+        },
+        "id": "1592719222940962817",
+        "is_identity_verified": false,
+        "location": "你的腋下",
+        "most_recent_tweet_id": "2132468757272592488",
+        "name": "腋窝",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1592719222940962817/1790639257",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2129893396647120896/Ll5rysN5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3554,
+          "following_count": 979,
+          "like_count": 5095,
+          "listed_count": 4,
+          "media_count": 285,
+          "tweet_count": 4107
+        },
+        "url": "",
+        "username": "mofuwo8964",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

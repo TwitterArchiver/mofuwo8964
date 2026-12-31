@@ -1,0 +1,179 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1592719222940962817",
+    "card_uri": "https://t.co/TZ7kQk1v2U",
+    "conversation_id": "2135101420408078396",
+    "created_at": "2026-12-21T19:53:41.000Z",
+    "display_text_range": [
+      0,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-21T20:53:41.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2135101420408078396"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "description": "腋窝's Space · Where live audio conversations happen",
+          "display_url": "x.com/i/spaces/1OdyV…",
+          "end": 23,
+          "expanded_url": "https://x.com/i/spaces/1OdyVeZXmeoLrn",
+          "images": [
+            {
+              "height": 630,
+              "url": "https://pbs.twimg.com/news_img/2135101421653729280/lwIVVcUo?format=jpg&name=orig",
+              "width": 1200
+            },
+            {
+              "height": 150,
+              "url": "https://pbs.twimg.com/news_img/2135101421653729280/lwIVVcUo?format=jpg&name=150x150",
+              "width": 150
+            }
+          ],
+          "start": 0,
+          "status": 200,
+          "title": "Happening now: 画画陪伴sps。吗 / X",
+          "unwound_url": "https://x.com/i/spaces/1OdyVeZXmeoLrn",
+          "url": "https://t.co/TZ7kQk1v2U"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2135101420408078396",
+    "lang": "zxx",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "https://t.co/TZ7kQk1v2U"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1592719222940962817",
+        "card_uri": "https://t.co/TZ7kQk1v2U",
+        "conversation_id": "2135101420408078396",
+        "created_at": "2026-12-21T19:53:41.000Z",
+        "display_text_range": [
+          0,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-21T20:53:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2135101420408078396"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "腋窝's Space · Where live audio conversations happen",
+              "display_url": "x.com/i/spaces/1OdyV…",
+              "end": 23,
+              "expanded_url": "https://x.com/i/spaces/1OdyVeZXmeoLrn",
+              "images": [
+                {
+                  "height": 630,
+                  "url": "https://pbs.twimg.com/news_img/2135101421653729280/lwIVVcUo?format=jpg&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2135101421653729280/lwIVVcUo?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 0,
+              "status": 200,
+              "title": "Happening now: 画画陪伴sps。吗 / X",
+              "unwound_url": "https://x.com/i/spaces/1OdyVeZXmeoLrn",
+              "url": "https://t.co/TZ7kQk1v2U"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2135101420408078396",
+        "lang": "zxx",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/TZ7kQk1v2U"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-16T03:20:40.000Z",
+        "description": "ひとりごと｜愚痴｜名字可以是迷雾｜迷雾之〇〇@data_syuxchu｜分身@batsu_emotion误ban请联系分身解除TT支持再续前缘，不支持有仇和好",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 22,
+                "username": "data_syuxchu"
+              },
+              {
+                "end": 52,
+                "start": 38,
+                "username": "batsu_emotion"
+              }
+            ]
+          }
+        },
+        "id": "1592719222940962817",
+        "is_identity_verified": false,
+        "location": "你的腋下",
+        "most_recent_tweet_id": "2135101420408078396",
+        "name": "腋窝",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1592719222940962817/1790639257",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2129893396647120896/Ll5rysN5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3543,
+          "following_count": 982,
+          "like_count": 5201,
+          "listed_count": 4,
+          "media_count": 286,
+          "tweet_count": 4152
+        },
+        "url": "",
+        "username": "mofuwo8964",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
